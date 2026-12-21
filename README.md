@@ -31,13 +31,22 @@ ProgramimiNeWWW2026_GrMjeshtriKS/
 └── README.md
 ```
 
-## Tri funksionet e JavaScript-it
+## Ndërfaqja dhe navigimi
+
+Në ballinë, secila kartelë me fotografi hap kategorinë përkatëse. Në katalog, kartelat tregojnë kategorinë mbi foto, çmimin fillestar dhe butonin **Kërko ofertë**. Kur miu kalon mbi kartelë, ajo ngrihet lehtë. Lëvizja çaktivizohet kur përdoruesi ka zgjedhur animacione të reduktuara në pajisje.
+
+Me tastin **Tab** kalon te kontrolli i radhës dhe me **Shift + Tab** kthehesh prapa. Korniza blu tregon fokusin. Lidhja **Kalo te përmbajtja** të çon përtej menusë kryesore.
+
+## Funksionet e JavaScript-it
 
 | Funksioni | Si punon | Si provohet |
 | --- | --- | --- |
-| A. Kërkimi dhe filtrimi | `filtro()` lexon titullin, kategorinë dhe fjalët kyçe të çdo kartele. `thjeshto()` barazon ë me e dhe ç me c. Kartelat që nuk përputhen fshihen me `hidden`. | Te Shërbimet kërko `shtepie`, pastaj `xyz123`. Kontrollo mesazhin kur nuk ka rezultate. Kliko **Shfaq të gjitha** për të rikthyer 13 kartelat. |
-| B. Formulari interaktiv | `nisFormularin()` ndalon dërgimin me `preventDefault()`. Emri duhet të ketë së paku 3 karaktere dhe përshkrimi 10 pas `trim()`. Kontrollohen gjithashtu emaili, qyteti dhe shërbimi. Gabimi shfaqet në faqe dhe fokusi kalon te fusha përkatëse. | Te Kontakti provo emrin ` Ab `. Më pas plotëso pesë fushat saktë dhe kliko **Shiko përmbledhjen**. Konfirmimi thotë qartë se është demonstrim. Nuk dërgohet email dhe nuk ruhen të dhëna në server. |
-| C. Të preferuarat | Një `Set` mban kodet e shërbimeve të zgjedhura. Klikimi në zemër shton ose heq kodin dhe numëruesi lexon `size`. Lista është në memorie gjatë përdorimit të katalogut. | Ruaj dy shërbime, hap **Të preferuarat**, hiq njërin dhe pastaj tjetrin. Kontrollo numëruesin 2 → 1 → 0 dhe mesazhin e listës bosh. |
+| A. Kërkimi dhe filtrimi | `fjaletEKerkimit()` heq fjalët e zakonshme nga frazat. `filtro()` kërkon të gjitha fjalët e mbetura në titull, kategori, përshkrim dhe fjalë kyçe, pavarësisht rendit. Kërkimi pranon edhe e për ë dhe c për ç. | Kërko `Më rrjedh rubineti` ose `rubineti po me rrjedh`. Të dyja gjejnë **Riparim tubacionesh**. Provo `xyz123` për mesazhin pa rezultate. |
+| B. Formulari interaktiv | `nisFormularin()` kontrollon emrin, emailin, qytetin, shërbimin dhe përshkrimin. Emri kërkon të paktën 3 karaktere dhe përshkrimi 10, pasi hiqen hapësirat në skaje. | Provo emrin `Ab` dhe kontrollo fokusin te fusha me gabim. Plotëso pesë fushat dhe zgjidh **Shiko përmbledhjen**. Formulari është demonstrues. Nuk dërgon email dhe nuk ruan të dhëna në server. |
+| C. Të preferuarat | Një `Set` mban kodet unike të shërbimeve. Ato ruhen në `localStorage` me çelësin `mjeshtriks.preferuarat`. Numëruesi përfshin edhe kartelat e fshehura nga filtrat. | Ruaj dy shërbime, rifresko faqen dhe filtro njërin. Numëruesi mbetet 2. Zgjidh **Shfaq të gjitha**, pastaj **Të preferuarat**. Hiqi me radhë dhe kontrollo kalimin 2 → 1 → 0. |
+| D. Renditja sipas çmimit | `rendit()` krahason çmimet si numra dhe ndryshon rendin e kartelave në faqe. Edhe navigimi me Tab ndjek rendin e ri. | Te **Rendit sipas çmimit** provo të dy drejtimet. Pa filtra, çmimi i parë është 10 € ose 60 €. **Shfaq të gjitha** rikthen 13 kartelat në rendin fillestar dhe ruan të preferuarat. |
+
+Nëse shfletuesi bllokon ruajtjen lokale, katalogu shfaq një njoftim. Në këtë rast, ndryshimet te të preferuarat mund të humbin pas rifreskimit.
 
 Qyteti i zgjedhur në ballinë kalon në katalog. Lidhja **Kërko ofertë** plotëson paraprakisht qytetin dhe shërbimin në formular. Në adresën e faqes nuk kalojnë emri, emaili apo përshkrimi i punës.
 
@@ -51,15 +60,18 @@ Plani fillestar i punës e ndan projektin si vijon.
 | Arjanit Gojani | Logjika e aplikacionit, të dhënat, autentikimi, rezervimet dhe validimi |
 | Të dy autorët | Integrimi i pjesëve, provat e funksioneve dhe dokumentimi |
 
-Repository i përbashkët nuk kishte histori kur u përgatit ky version. Tabela më poshtë identifikon ndryshimet reale të regjistruara me autorin Git të konfiguruar në këtë kompjuter. Importi i aplikacionit përmbledh skedarët ekzistues dhe nuk identifikon veçmas autorin e çdo pjese. Nuk ka ende një commit të veçantë të Elionës ose një commit me bashkautorë në këtë histori.
+Tabela tregon autorin e regjistruar në Git për secilin commit. Emri `Eliona` në Git i përket Eliona Mulajt. Importi i aplikacionit ekzistues nuk e ndan autorësinë sipas skedarëve.
 
 | Commit-i | Autori në Git | Përmbajtja |
 | --- | --- | --- |
-| [`4694ca3`](https://github.com/elionamulaj/MjeshtriKS/commit/4694ca33e2abd8db5ed5edc85163f270e6caf317) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
-| [`2a188f3`](https://github.com/elionamulaj/MjeshtriKS/commit/2a188f3a63e68b868cd47c55408fea5d50d9c73c) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
-| [`77922b6`](https://github.com/elionamulaj/MjeshtriKS/commit/77922b6989c37845c4cc8af520dd8f1e3f63fcea) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
+| [`e40a530`](https://github.com/elionamulaj/MjeshtriKS/commit/e40a530b31b3f9a239627724c7e0ccd225c1d73e) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
+| [`5482cf1`](https://github.com/elionamulaj/MjeshtriKS/commit/5482cf17b0bc18b8ec97d7868c63f3fd83a21b00) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
+| [`6dd615b`](https://github.com/elionamulaj/MjeshtriKS/commit/6dd615b7dd93dc6a41304364a1964c216eebc91f) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
+| [`22a67e2`](https://github.com/elionamulaj/MjeshtriKS/commit/22a67e2240b6c9f79cebe1277f6fe63bd8905ccd) | Arjanit Gojani | Udhëzimet e hapjes, burimet dhe provat e versionit HTML |
+| [`64db3b1`](https://github.com/elionamulaj/MjeshtriKS/commit/64db3b116381ba996f28dd78b4b164e1d513f6e1) | Eliona | Përmirësimi i kartelave, animacionet, përshtatja për telefon dhe fokusi me tastierë |
+| [`b5c1ca2`](https://github.com/elionamulaj/MjeshtriKS/commit/b5c1ca2613e7fb81c6143d55e72c298348b0853e) | Eliona | Renditja sipas çmimit, kërkimi sipas problemit, ruajtja lokale dhe numëruesi i të preferuarave |
 
-Për kontrollin e historisë përdor `git log --oneline --format="%h %an %s"`. Komanda `git rev-parse HEAD` tregon SHA-në e plotë të versionit aktual.
+Për të kontrolluar historinë, përdor `git log --format="%h %an %s"`. Për të gjetur identifikuesin e commit-it të këtij dokumentimi, përdor `git log -1 --format=%h --grep="^Dokumento testimin në 360 px dhe 1000 px"`.
 
 ## Burimet dhe licencat
 
@@ -89,8 +101,17 @@ Për kontrollin e historisë përdor `git log --oneline --format="%h %an %s"`. K
 | [terrace.webp](images/terrace.webp) | [Unsplash](https://unsplash.com/photos/93TYtgVkGOo) | [Unsplash License](https://unsplash.com/license) |
 | [tools.jpg](images/tools.jpg) | [Pexels](https://images.pexels.com/photos/209235/pexels-photo-209235.jpeg) | [Pexels License](https://www.pexels.com/license/) |
 
-## Verifikimi
+## Testimi në 360 px dhe 1000 px
 
-Referencat, tema, kërkesat e lëndës dhe emrat e autorëve u dhanë nga grupi.
+Tri faqet HTML të versionit `b5c1ca2` u hapën nga disku në Chrome 159 me rrjetin të çaktivizuar. Playwright simuloi dy madhësi të dritares së shfletuesit. Të gjitha kontrollet më poshtë kaluan në të dyja madhësitë.
 
-Në Chrome u provuan faqet lokale pa internet në gjerësitë 320, 360, 768, 1000 dhe 1440 pikselë. U kontrolluan lidhjet, renditja e kartelave, mungesa e tejkalimit horizontal, fokusi me Tab, ngarkimi i imazheve, kërkimi pa rezultate, rikthimi i kartelave, numëruesi dhe validimi i formularit. Gjatë verifikimit u korrigjua lidhja e ofertës që të kalojë nga katalogu te kontakti me qytetin dhe shërbimin e zgjedhur.
+| Faqja | 360 × 800 px | 1000 × 800 px |
+| --- | --- | --- |
+| Ballina | Zgjedhja e qytetit dhe butoni i kërkimit vendosen njëri poshtë tjetrit. | Zgjedhja e qytetit dhe butoni i kërkimit janë në një rresht. |
+| Shërbimet | Filtrat vendosen njëri pas tjetrit dhe kartelat në një kolonë. | Kërkimi zë një rresht, filtrat e tjerë ndajnë rreshtin pasues dhe kartelat shfaqen në tri kolona. |
+| Kontakti | Formulari shfaqet poshtë udhëzimeve. | Formulari shfaqet në të djathtë të udhëzimeve. |
+
+- **Paraqitja dhe navigimi.** Imazhet u ngarkuan dhe asnjë faqe nuk kërkoi lëvizje horizontale. U verifikuan galeria, animacionet me dhe pa lëvizje të reduktuar, fokusi me Tab dhe Shift + Tab dhe lidhja për kalim te përmbajtja.
+- **Katalogu.** U provuan kërkimi nga ballina, filtrimi pa rezultate, renditja në të dy drejtimet dhe rikthimi i 13 kartelave. Dy të preferuarat mbetën të ruajtura pas rifreskimit. Numëruesi mbeti 2 kur filtri shfaqi vetëm njërën dhe zbriti në 0 pas heqjes së të dyjave.
+- **Kërkesa për ofertë.** Nga ballina u zgjodhën Mitrovicë e Veriut dhe instalimet elektrike. Lidhja **Kërko ofertë** plotësoi qytetin dhe shërbimin në formular. Dërgimi me fusha bosh e ktheu fokusin te emri. Pas plotësimit, fokusi kaloi te përmbledhja.
+
