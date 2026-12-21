@@ -23,7 +23,7 @@
         </ul>
       </nav>
     </header>
-    <main id="permbajtja">
+    <main id="permbajtja" tabindex="-1">
       <section class="hero" aria-label="Kërkimi i shërbimeve">
         <div class="skenat">
           <img
@@ -65,7 +65,7 @@
                 id="kerkesa"
                 type="search"
                 name="q"
-                placeholder="Përshkruaj problemin ose shërbimin që të duhet"
+                placeholder="Çfarë shërbimi të duhet?"
               />
             </div>
             <div class="veprimet">
@@ -147,8 +147,8 @@
           </button>
         </div>
       </section>
-      <section id="sherbimet" class="container projektet">
-        <h2>Mjeshtër për çdo projekt në <span id="qyteti-titull">Prishtinë</span></h2>
+      <section id="sherbimet" class="container projektet" tabindex="-1" aria-labelledby="titulli">
+        <h2 id="titulli">Mjeshtër për çdo projekt në <span id="qyteti-titull">Prishtinë</span></h2>
         <ul class="kategorite">
           <li>
             <a href="katalogu.html?kategoria=pastrim"
@@ -191,28 +191,32 @@
             >
           </li>
         </ul>
-        <div class="fotot">
-          <a href="katalogu.html?kategoria=pastrim"
-            ><img src="images/clean.jpg" alt="Pastrimi i banakut në kuzhinë" /><span
-              >Pastrim shtëpie</span
-            ></a
-          >
-          <a href="katalogu.html?kategoria=hidraulike"
-            ><img src="images/pipes.jpg" alt="Hidraulik që riparon tubin e lavamanit" /><span
-              >Riparim tubacionesh</span
-            ></a
-          >
-          <a href="katalogu.html?kategoria=elektrike"
-            ><img src="images/electrical.jpg" alt="Kontrolli i siguresave në panelin elektrik" /><span
-              >Instalime elektrike</span
-            ></a
-          >
-          <a href="katalogu.html?kategoria=ngjyrosje"
-            ><img src="images/painting.jpg" alt="Muri i dhomës dhe veglat e bojaxhiut" /><span
-              >Ngjyrosje e brendshme</span
-            ></a
-          >
-        </div>
+        <ul class="fotot">
+          <li>
+            <a href="katalogu.html?kategoria=pastrim">
+              <img src="images/clean.jpg" alt="" />
+              <span>Pastrim shtëpie</span>
+            </a>
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=hidraulike">
+              <img src="images/pipes.jpg" alt="" />
+              <span>Riparim tubacionesh</span>
+            </a>
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=elektrike">
+              <img src="images/electrical.jpg" alt="" />
+              <span>Instalime elektrike</span>
+            </a>
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=ngjyrosje">
+              <img src="images/painting.jpg" alt="" />
+              <span>Ngjyrosje e brendshme</span>
+            </a>
+          </li>
+        </ul>
         <a class="me-shume" href="katalogu.html"
           >Shiko të gjitha shërbimet <img src="images/arrowright-teal.svg" alt="" width="18" height="18"
         /></a>

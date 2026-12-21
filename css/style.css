@@ -135,10 +135,19 @@ button:hover {
 .kryesor:hover {
   background: #005c51;
 }
-:focus-visible {
+:is(:focus-visible, .fushe:has(input:focus-visible)) {
+  scroll-margin-block: 12px;
   outline: 3px solid #0754b3;
   outline-offset: 3px;
   box-shadow: 0 0 0 3px white;
+}
+/* Thekso të gjithë fushën e kërkimit, bashkë me ikonën. */
+.fushe:has(input:focus-visible) input {
+  outline: none;
+  box-shadow: none;
+}
+main:focus-visible {
+  outline-offset: -3px;
 }
 .fshehur,
 .kalo:not(:focus) {
@@ -239,8 +248,7 @@ footer a:not(.logo),
   font-size: 14px;
 }
 footer a:not(.logo):hover,
-.me-shume:hover,
-.cmimi a:hover {
+.me-shume:hover {
   text-decoration: underline;
 }
 
@@ -285,7 +293,7 @@ footer a:not(.logo):hover,
     linear-gradient(0deg, #080f1259, transparent 38%);
 }
 .hero .container {
-  padding: 56px 0 74px;
+  padding: 56px 0 86px;
 }
 .hero h1 {
   font-size: clamp(50px, 4.45vw, 66px);
@@ -318,6 +326,7 @@ footer a:not(.logo):hover,
 }
 .fushe {
   padding: 0 4px;
+  border-radius: 10px;
   min-width: 0;
 }
 .fushe input {
@@ -337,8 +346,7 @@ textarea::placeholder {
   margin-top: 10px;
 }
 .vendndodhja {
-  width: 35%;
-  max-width: 183px;
+  width: 208px;
   position: relative;
 }
 .vendndodhja img {
@@ -393,7 +401,12 @@ textarea::placeholder {
 }
 .poshte {
   bottom: 15px;
-  left: calc(50% - 15px);
+  left: calc(50% - 22px);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
 }
 .galeria {
   right: 3.4%;
@@ -407,14 +420,17 @@ textarea::placeholder {
   border-radius: 32px;
 }
 .galeria a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
   padding: 8px 15px;
   font-size: 13px;
   font-weight: 520;
   margin-right: 8px;
 }
 .galeria button {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border-color: #ffffffb0;
 }
@@ -448,10 +464,13 @@ textarea::placeholder {
 }
 .fotot {
   display: grid;
+  padding: 0;
+  list-style: none;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
 }
 .fotot a {
+  display: block;
   position: relative;
   border-radius: 16px;
   overflow: hidden;
@@ -460,15 +479,22 @@ textarea::placeholder {
 }
 .fotot a::after {
   content: '';
-  background: linear-gradient(transparent 35%, #000b);
+  background: linear-gradient(transparent 30%, #08131a66 60%, #08131aeb);
 }
 .fotot img {
   width: 100%;
   aspect-ratio: 0.95;
-  transition: transform 0.4s;
 }
-.fotot a:hover img {
-  transform: scale(1.05);
+.fotot a::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white url('../images/arrowright-teal.svg') center / 18px no-repeat;
 }
 .fotot span {
   position: absolute;
@@ -479,7 +505,8 @@ textarea::placeholder {
   font: 700 19px/1.3 var(--titull);
 }
 .me-shume {
-  margin-top: 28px;
+  margin-top: 18px;
+  min-height: 44px;
 }
 
 /* Katalogu dhe lista e të preferuarave */
@@ -532,7 +559,7 @@ article {
   position: relative;
   border-radius: 18px;
   background: white;
-  box-shadow: 0 4px 14px #0a323306;
+  box-shadow: 0 4px 16px #0a32330d;
   border: 1px solid var(--vije);
   overflow: hidden;
   display: flex;
@@ -546,9 +573,16 @@ article .foto {
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 21px;
+  padding: 18px 20px 16px;
 }
 .lloji {
+  position: absolute;
+  top: 16px;
+  left: 14px;
+  padding: 6px 12px;
+  border-radius: 30px;
+  background: #fff;
+  box-shadow: 0 2px 10px #07152220;
   font-size: 13px;
   color: var(--jeshile);
   font-weight: 650;
@@ -556,25 +590,46 @@ article .foto {
 .detaje h2,
 .kontakt h2 {
   font-size: 22px;
-  margin: 7px 0 10px;
+  margin: 0 0 8px;
 }
 .detaje p {
   font-size: 14px;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   flex: 1;
 }
 .cmimi {
   border-top: 1px solid var(--vije);
-  padding-top: 15px;
-  gap: 5px;
+  padding-top: 12px;
+  gap: 8px;
   flex-wrap: wrap;
+}
+.cmimi span {
+  font-size: 14px;
+  color: var(--gri);
+}
+.cmimi strong {
+  font: 800 19px/1.3 var(--titull);
+  color: var(--tekst);
+}
+.cmimi a {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: var(--sfond);
+}
+.cmimi a:is(:hover, :focus-visible) {
+  background: var(--jeshile);
+  color: white;
+}
+.cmimi a:is(:hover, :focus-visible) img {
+  filter: brightness(0) invert(1);
 }
 .zemer {
   position: absolute;
-  top: 13px;
-  right: 13px;
-  width: 40px;
-  height: 40px;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 0;
   box-shadow: 0 2px 10px #07152226;
@@ -585,8 +640,31 @@ article .foto {
 .zemer[aria-pressed='true'] img {
   filter: brightness(0) invert(1);
 }
-.zemer:hover {
-  transform: scale(1.08);
+article:focus-within {
+  border-color: var(--jeshile);
+}
+@media (hover: hover) and (pointer: fine) {
+  article:hover {
+    border-color: var(--jeshile);
+    box-shadow: 0 10px 26px #0a32331a;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  article,
+  .fotot a {
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  }
+  article:hover,
+  .fotot a:hover {
+    transform: translateY(-3px);
+  }
+  .fotot img {
+    transition: transform 0.3s;
+  }
+  .fotot a:hover img,
+  .zemer:hover {
+    transform: scale(1.04);
+  }
 }
 
 /* Kontakti */
@@ -739,8 +817,18 @@ article .foto {
   nav li:last-child a {
     padding: 9px 16px;
   }
+  nav a,
+  footer a {
+    min-height: 44px;
+  }
+  input,
+  textarea,
+  select,
+  .vendndodhja select {
+    font-size: 16px;
+  }
   .hero .container {
-    padding: 46px 0 87px;
+    padding: 32px 0 88px;
   }
   .skenat img {
     object-position: 61% center;
@@ -758,23 +846,18 @@ article .foto {
   .kerkimi {
     padding: 10px 12px 13px;
   }
-  .veprimet,
   .fushe {
     gap: 8px;
   }
   .fushe input {
-    font-size: 14px;
+    height: 44px;
   }
   .veprimet .kryesor {
     font-size: 14px;
     gap: 6px;
     padding: 10px 6px;
   }
-  .vendndodhja {
-    width: 42%;
-  }
   .vendndodhja select {
-    font-size: 13px;
     padding-left: 29px;
     padding-right: 23px;
   }
@@ -786,16 +869,16 @@ article .foto {
     right: 6px;
     width: 13px;
   }
-  .hero small,
-  .statistika li {
-    font-size: clamp(10px, 2.9vw, 12px);
+  .hero small {
+    font-size: 12px;
   }
   .statistika {
     max-width: 390px;
     justify-content: space-between;
   }
   .statistika li {
-    padding: 0 3.5%;
+    font-size: 12px;
+    padding: 0 2%;
   }
   .statistika li:last-child {
     padding-right: 0;
@@ -809,16 +892,18 @@ article .foto {
   .galeria {
     bottom: 18px;
     right: 5%;
-    gap: 6px;
+    gap: 8px;
+    max-width: calc(90% - 56px);
   }
   .galeria button {
-    width: 35px;
-    height: 35px;
+    flex-shrink: 0;
   }
   .galeria a {
-    font-size: 11px;
-    padding: 7px 10px;
-    margin-right: 1px;
+    font-size: 12px;
+    line-height: 1.3;
+    padding: 6px 10px;
+    margin-right: 0;
+    text-align: center;
   }
   .poshte {
     left: 5%;
@@ -827,7 +912,7 @@ article .foto {
   .projektet,
   .katalogu,
   .kontakt {
-    padding-block: 32px;
+    padding-block: 24px 32px;
   }
   .projektet h2 {
     text-wrap: balance;
@@ -849,7 +934,14 @@ article .foto {
     gap: 12px;
   }
   .fotot img {
-    aspect-ratio: 0.92;
+    aspect-ratio: 1.1;
+  }
+  .fotot a::before {
+    top: 9px;
+    right: 9px;
+    width: 27px;
+    height: 27px;
+    background-size: 16px;
   }
   .fotot span {
     font-size: 15px;
@@ -861,15 +953,16 @@ article .foto {
     align-items: start;
     flex-direction: column;
   }
+  .cmimi a {
+    padding-inline: 10px;
+  }
   .filtrat {
     margin-top: 18px;
     grid-template-columns: minmax(0, 1fr) auto;
-    gap: 9px;
   }
   .filtrat select,
   .filtrat button {
-    font-size: 13px;
-    padding-inline: 10px;
+    padding-inline: 12px;
   }
   .kontakt {
     display: flex;
@@ -881,8 +974,8 @@ article .foto {
     width: 100%;
   }
   .hyrja img {
-    max-height: 160px;
-    margin-bottom: 18px;
+    max-height: 128px;
+    margin-bottom: 14px;
   }
   .hyrja p {
     font-size: 15px;
@@ -904,6 +997,37 @@ article .foto {
 }
 @media (max-width: 580px) {
   #kartelat {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  article .foto {
+    aspect-ratio: 2;
+  }
+  .veprimet {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .vendndodhja {
+    width: 100%;
+  }
+}
+@media (max-width: 390px) {
+  .statistika li {
+    font-size: 11px;
+  }
+  .fotot img {
+    aspect-ratio: 0.9;
+  }
+  #kontakti {
+    padding: 14px;
+  }
+  #kontakti .kryesor {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 375px) {
+  .filtrat {
     grid-template-columns: minmax(0, 1fr);
   }
 }

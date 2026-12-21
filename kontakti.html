@@ -23,7 +23,7 @@
         </ul>
       </nav>
     </header>
-    <main id="permbajtja">
+    <main id="permbajtja" tabindex="-1">
       <section class="container kontakt" aria-labelledby="titulli">
         <div class="hyrja">
           <h1 id="titulli">Kërko një <span>ofertë</span></h1>
@@ -36,8 +36,8 @@
             <li>Kur dëshiron të kryhet puna.</li>
           </ul>
         </div>
-        <form id="kontakti" novalidate>
-          <h2>Detajet e kërkesës</h2>
+        <form id="kontakti" aria-labelledby="titulli-formes" novalidate>
+          <h2 id="titulli-formes">Detajet e kërkesës</h2>
           <div>
             <label for="emri">Emri dhe mbiemri</label
             ><input
@@ -139,10 +139,10 @@
             <small id="udhezimi">Shkruaj të paktën 10 karaktere.</small>
           </div>
           <p id="gabimi" role="alert" hidden></p>
-          <button type="submit" class="kryesor">
+          <button type="submit" class="kryesor" aria-describedby="shenim">
             Shiko përmbledhjen <img src="images/arrowright-white.svg" alt="" width="18" height="18" />
           </button>
-          <small>Formular demonstrues. Të dhënat mbeten në këtë faqe.</small>
+          <small id="shenim">Formular demonstrues. Të dhënat mbeten në këtë faqe.</small>
           <div id="konfirmimi" role="status" tabindex="-1" hidden>
             <h3>Përmbledhje demonstrimi</h3>
             <p id="permbledhja"></p>

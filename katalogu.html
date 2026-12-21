@@ -26,11 +26,11 @@
         </ul>
       </nav>
     </header>
-    <main id="permbajtja">
+    <main id="permbajtja" tabindex="-1">
       <section class="container katalogu" aria-labelledby="titulli">
         <div class="kreu-katalogut">
           <h1 id="titulli">Shërbimet <span id="zona"></span></h1>
-          <button id="te-ruajturat" type="button" aria-pressed="false">
+          <button id="te-ruajturat" type="button" aria-controls="kartelat" aria-pressed="false">
             <img src="images/heart-teal.svg" alt="" width="20" height="20" /> Të preferuarat
             <span id="numeruesi" aria-live="polite">0</span>
           </button>
@@ -87,8 +87,8 @@
               <h2>Pastrim shtëpie</h2>
               <p>Pastrimi i kuzhinës, banjës dhe dhomave, me pajisjet e nevojshme të përfshira.</p>
               <div class="cmimi">
-                <strong>Nga 10 €</strong
-                ><a href="kontakti.html?sherbimi=pastrim" aria-label="Kërko ofertë për pastrim shtëpie"
+                <span>Nga <strong>10 €</strong></span>
+                <a href="kontakti.html?sherbimi=pastrim" aria-label="Kërko ofertë për pastrim shtëpie"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
                 /></a>
               </div>
@@ -114,8 +114,8 @@
               <h2>Riparime shtëpiake</h2>
               <p>Montim raftesh dhe mobiliesh, ndërrim dorezash dhe rregullim dyersh.</p>
               <div class="cmimi">
-                <strong>Nga 15 €</strong
-                ><a
+                <span>Nga <strong>15 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=riparime"
                   aria-label="Kërko ofertë për riparime shtëpiake"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -146,8 +146,8 @@
               <h2>Riparim tubacionesh</h2>
               <p>Rregullim i rrjedhjeve, ndërrim rubinetash dhe zhbllokim i tubave të ujit.</p>
               <div class="cmimi">
-                <strong>Nga 12 €</strong
-                ><a
+                <span>Nga <strong>12 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=hidraulike"
                   aria-label="Kërko ofertë për riparim tubacionesh"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -175,8 +175,8 @@
               <h2>Instalime elektrike</h2>
               <p>Kontroll i instalimeve dhe vendosje prizash, çelësash e ndriçimi në banesë.</p>
               <div class="cmimi">
-                <strong>Nga 20 €</strong
-                ><a
+                <span>Nga <strong>20 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=elektrike"
                   aria-label="Kërko ofertë për instalime elektrike"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -204,8 +204,8 @@
               <h2>Ngjyrosje e brendshme</h2>
               <p>Mbrojtje e dyshemesë, përgatitje e mureve dhe lyerje me ngjyrën që zgjedh.</p>
               <div class="cmimi">
-                <strong>Nga 25 €</strong
-                ><a
+                <span>Nga <strong>25 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=ngjyrosje"
                   aria-label="Kërko ofertë për ngjyrosje e brendshme"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -228,8 +228,8 @@
               <h2>Mirëmbajtje kopshti</h2>
               <p>Kositje bari, mbjellje lulesh dhe kujdes për bimët e oborrit sipas stinës.</p>
               <div class="cmimi">
-                <strong>Nga 18 €</strong
-                ><a
+                <span>Nga <strong>18 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=kopshtari"
                   aria-label="Kërko ofertë për mirëmbajtje kopshti"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -257,8 +257,8 @@
               <h2>Bartje mobiliesh</h2>
               <p>Paketim, ngarkim dhe transport i mobilieve deri te adresa e shtëpisë së re.</p>
               <div class="cmimi">
-                <strong>Nga 30 €</strong
-                ><a
+                <span>Nga <strong>30 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=transport"
                   aria-label="Kërko ofertë për bartje mobiliesh"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -286,8 +286,8 @@
               <h2>Servis kondicioneri</h2>
               <p>Pastrim i filtrave dhe kontroll i ftohjes e ngrohjes para fillimit të sezonit.</p>
               <div class="cmimi">
-                <strong>Nga 20 €</strong
-                ><a
+                <span>Nga <strong>20 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=klimatizim"
                   aria-label="Kërko ofertë për servis kondicioneri"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -315,8 +315,8 @@
               <h2>Kuzhina me porosi</h2>
               <p>Matje e hapësirës, punim i dollapëve dhe montim i kuzhinës sipas projektit.</p>
               <div class="cmimi">
-                <strong>Nga 50 €</strong
-                ><a
+                <span>Nga <strong>50 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=zdrukthetari"
                   aria-label="Kërko ofertë për kuzhina me porosi"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -347,8 +347,8 @@
               <h2>Renovim banese</h2>
               <p>Riorganizim i dhomave, shtrim pllakash dhe përfundim i punimeve në banesë.</p>
               <div class="cmimi">
-                <strong>Nga 60 €</strong
-                ><a
+                <span>Nga <strong>60 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=ndertimtari"
                   aria-label="Kërko ofertë për renovim banese"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -376,8 +376,8 @@
               <h2>Ndërrim bravash</h2>
               <p>Hapje dere, zëvendësim i bravës së dëmtuar dhe përshtatje e mekanizmit të ri.</p>
               <div class="cmimi">
-                <strong>Nga 15 €</strong
-                ><a
+                <span>Nga <strong>15 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=bravandreqes"
                   aria-label="Kërko ofertë për ndërrim bravash"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -405,8 +405,8 @@
               <h2>Riparim kompjuteri</h2>
               <p>Diagnostikim i laptopit, ndërrim pjesësh dhe konfigurim i programeve të punës.</p>
               <div class="cmimi">
-                <strong>Nga 12 €</strong
-                ><a
+                <span>Nga <strong>12 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=kompjutere"
                   aria-label="Kërko ofertë për riparim kompjuteri"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
@@ -434,8 +434,8 @@
               <h2>Kontroll i veturës</h2>
               <p>Inspektim i gomave, kontroll i frenave dhe diagnostikim para udhëtimeve të gjata.</p>
               <div class="cmimi">
-                <strong>Nga 15 €</strong
-                ><a
+                <span>Nga <strong>15 €</strong></span>
+                <a
                   href="kontakti.html?sherbimi=mekanike"
                   aria-label="Kërko ofertë për kontroll i veturës"
                   >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
