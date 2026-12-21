@@ -16,7 +16,7 @@ Tri faqet përdorin HTML, CSS dhe JavaScript. Ato funksionojnë pa internet, pa 
 
 ### I njëjti version në të dy kompjuterët
 
-Për klonimin e parë përdor `git clone https://github.com/elionamulaj/MjeshtriKS.git ProgramimiNeWWW2026_GrMjeshtriKS`. Nëse e ke klonuar projektin, hape dosjen ekzistuese me **File → Open Folder** në VS Code. Zgjidh dosjen që përmban tri faqet HTML. Hape **Terminal → New Terminal** brenda saj.
+Për klonimin e parë përdor `git clone https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS.git`. Nëse e ke klonuar projektin, hape dosjen ekzistuese me **File → Open Folder** në VS Code. Zgjidh dosjen që përmban tri faqet HTML. Hape **Terminal → New Terminal** brenda saj.
 
 Kontrollo gjendjen me `git status --short --branch`. Nëse liston skedarë të ndryshuar, ruaje punën lokale para përditësimit. Kur kopja është e pastër, përdor këto komanda.
 
@@ -70,16 +70,16 @@ Tabela lidh kontributet me commit-et përkatëse. Ndarja 50/50 përfshin edhe pu
 
 | Commit-i | Autori në Git | Përmbajtja |
 | --- | --- | --- |
-| [`e40a530`](https://github.com/elionamulaj/MjeshtriKS/commit/e40a530b31b3f9a239627724c7e0ccd225c1d73e) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
-| [`5482cf1`](https://github.com/elionamulaj/MjeshtriKS/commit/5482cf17b0bc18b8ec97d7868c63f3fd83a21b00) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
-| [`6dd615b`](https://github.com/elionamulaj/MjeshtriKS/commit/6dd615b7dd93dc6a41304364a1964c216eebc91f) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
-| [`22a67e2`](https://github.com/elionamulaj/MjeshtriKS/commit/22a67e2240b6c9f79cebe1277f6fe63bd8905ccd) | Arjanit Gojani | Udhëzimet e hapjes, funksionet, burimet dhe verifikimi i faqeve |
-| [`64db3b1`](https://github.com/elionamulaj/MjeshtriKS/commit/64db3b116381ba996f28dd78b4b164e1d513f6e1) | Eliona Mulaj | Kartelat, paraqitja në telefon dhe fokusi me tastierë |
-| [`b5c1ca2`](https://github.com/elionamulaj/MjeshtriKS/commit/b5c1ca2613e7fb81c6143d55e72c298348b0853e) | Eliona Mulaj | Renditja sipas çmimit, kërkimi me fjalë kyçe dhe ruajtja në `localStorage` |
-| [`bfdf024`](https://github.com/elionamulaj/MjeshtriKS/commit/bfdf024599d781a00c95f01d0b8dcdd33fe763f2) | Arjanit Gojani | Kontrolli i versionit të integruar pas ndryshimeve të të dy autorëve |
-| [`938ae6c`](https://github.com/elionamulaj/MjeshtriKS/commit/938ae6c5bbf9c7365368665b2090ce2b2984b3d8) | Arjanit Gojani | Korrigjimi i navigimit në React dhe testi i ri në Chrome |
+| [`e40a530`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/e40a530b31b3f9a239627724c7e0ccd225c1d73e) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
+| [`5482cf1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/5482cf17b0bc18b8ec97d7868c63f3fd83a21b00) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
+| [`6dd615b`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/6dd615b7dd93dc6a41304364a1964c216eebc91f) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
+| [`22a67e2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/22a67e2240b6c9f79cebe1277f6fe63bd8905ccd) | Arjanit Gojani | Udhëzimet e hapjes, funksionet, burimet dhe verifikimi i faqeve |
+| [`64db3b1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/64db3b116381ba996f28dd78b4b164e1d513f6e1) | Eliona Mulaj | Kartelat, paraqitja në telefon dhe fokusi me tastierë |
+| [`b5c1ca2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/b5c1ca2613e7fb81c6143d55e72c298348b0853e) | Eliona Mulaj | Renditja sipas çmimit, kërkimi me fjalë kyçe dhe ruajtja në `localStorage` |
+| [`bfdf024`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/bfdf024599d781a00c95f01d0b8dcdd33fe763f2) | Arjanit Gojani | Kontrolli i versionit të integruar pas ndryshimeve të të dy autorëve |
+| [`938ae6c`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/938ae6c5bbf9c7365368665b2090ce2b2984b3d8) | Arjanit Gojani | Korrigjimi i navigimit në React dhe testi i ri në Chrome |
 
-Shih [historinë e plotë të commit-eve në GitHub](https://github.com/elionamulaj/MjeshtriKS/commits/main/) ose përdor `git log --format="%h %an %s"` në terminal.
+Shih [historinë e plotë të commit-eve në GitHub](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commits/main/) ose përdor `git log --format="%h %an %s"` në terminal.
 
 ## Burimet dhe licencat
 
