@@ -70,7 +70,7 @@ Qyteti i zgjedhur në ballinë kalon në katalog. Lidhja **Kërko ofertë** plot
 
 ## Ndarja e punës dhe historia e projektit
 
-E ndamë punën në mënyrë të barabartë, **50% Arjanit Gojani dhe 50% Eliona Mulaj**. Vendimet kryesore për projektin i morëm vetë. Zgjodhëm temën, shërbimet për tregun e Kosovës dhe mënyrën si vizitori kalon nga kërkimi te kërkesa për ofertë. Për integrimin, testimin dhe dokumentimin kemi përgjegjësi të përbashkët.
+E ndamë punën në mënyrë të barabartë, **50% Arjanit Gojani dhe 50% Eliona Mulaj**. Zgjodhëm temën, shërbimet për tregun e Kosovës dhe mënyrën si vizitori kalon nga kërkimi te kërkesa për ofertë. Për integrimin, testimin dhe dokumentimin kemi përgjegjësi të përbashkët.
 
 - **Arjanit Gojani** punoi me logjikën e aplikacionit, të dhënat, rezervimet dhe validimin e formularit. Në GitHub shtoi versionin fillestar të aplikacionit dhe tri faqet e lëndës.
 - **Eliona Mulaj** punoi me ndërfaqen, kartelat, përshtatjen për telefon dhe navigimin me tastierë. Përmirësoi kërkimin me fjalë kyçe dhe shtoi renditjen sipas çmimit e ruajtjen e të preferuarave.
@@ -85,7 +85,7 @@ Tabela lidh kontributet me commit-et përkatëse. Ndarja 50/50 përfshin edhe pu
 | [`22a67e2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/22a67e2240b6c9f79cebe1277f6fe63bd8905ccd) | Arjanit Gojani | Udhëzimet e hapjes, funksionet, burimet dhe verifikimi i faqeve |
 | [`64db3b1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/64db3b116381ba996f28dd78b4b164e1d513f6e1) | Eliona Mulaj | Kartelat, paraqitja në telefon dhe fokusi me tastierë |
 | [`b5c1ca2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/b5c1ca2613e7fb81c6143d55e72c298348b0853e) | Eliona Mulaj | Renditja sipas çmimit, kërkimi me fjalë kyçe dhe ruajtja në `localStorage` |
-| [`1f57c61`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/1f57c616f33372b18c70086855c2c62e1538c414) | Eliona Mulaj | Testimi në 360 px dhe 1000 px, dokumentimi i ndërfaqes |
+| [`1f57c61`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/1f57c616f33372b18c70086855c2c62e1538c414) | Eliona Mulaj | Dokumentimi i ndërfaqes dhe i testeve në 360 e 1000 px |
 | [`bfdf024`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/bfdf024599d781a00c95f01d0b8dcdd33fe763f2) | Arjanit Gojani | Kontrolli i versionit të integruar pas ndryshimeve të të dy autorëve |
 | [`938ae6c`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/938ae6c5bbf9c7365368665b2090ce2b2984b3d8) | Arjanit Gojani | Korrigjimi i navigimit në React dhe testi i ri në Chrome |
 
