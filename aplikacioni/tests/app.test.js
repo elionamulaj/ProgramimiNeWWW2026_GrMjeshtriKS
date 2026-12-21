@@ -121,6 +121,25 @@ test('Rolet, regjistrimi, verifikimi, shërbimet, rezervimi dhe urgjenca', async
   await c('/dashboard', undefined, 'GET', 401)
 })
 test(
+  'Chrome · kalimi nga kartela e ballinës te rezultatet pas lëvizjes poshtë',
+  { skip: !process.env.BROWSER_TEST },
+  async () => {
+    const browser = await chromium.launch({ channel: 'chrome' })
+    try {
+      const page = await browser.newPage({ viewport: { width: 1000, height: 900 } })
+      const errors = []
+      page.on('pageerror', (error) => errors.push(error.message))
+      await page.goto(base)
+      await page.locator('.categories .tile').first().click()
+      await page.locator('.pro-card').first().click()
+      await page.locator('.bio').waitFor()
+      assert.deepEqual(errors, [])
+    } finally {
+      await browser.close()
+    }
+  },
+)
+test(
   'Chrome · kërkimi, llogaritë demo, rezervimi, biseda live dhe vlerësimi',
   { skip: !process.env.BROWSER_TEST },
   async () => {

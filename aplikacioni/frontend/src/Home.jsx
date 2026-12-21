@@ -110,7 +110,11 @@ function Hero() {
     return () => clearTimeout(timer)
   }, [index, paused])
   useEffect(() => {
-    const check = () => setSticky(ref.current.getBoundingClientRect().bottom < 0)
+    const check = () => {
+      const hero = ref.current
+      if (!hero) return
+      setSticky(hero.getBoundingClientRect().bottom < 0)
+    }
     check()
     window.addEventListener('scroll', check, { passive: true })
     return () => window.removeEventListener('scroll', check)
