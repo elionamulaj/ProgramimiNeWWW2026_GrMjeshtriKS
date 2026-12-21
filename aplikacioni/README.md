@@ -6,7 +6,9 @@ Projekt semestral për lëndën Programimi në WWW. Klientët mund të gjejnë m
 
 ## Si ta hapësh
 
-Në kompjuterin ku është përgatitur projekti, hape terminalin brenda dosjes `MjeshtriKS` dhe ekzekuto komandën e mëposhtme.
+Ky është aplikacioni shtesë me React, Express dhe MySQL. Për tri faqet HTML të lëndës ndiq [udhëzimet në rrënjën e projektit](../README.md).
+
+Hape terminalin në dosjen `aplikacioni`, ku gjendet `package.json`. Nëse është hera e parë që e nis në këtë dosje, ndiq seksionin e instalimit më poshtë. Pas instalimit mjafton komanda e mëposhtme.
 
 ```sh
 npm run dev
