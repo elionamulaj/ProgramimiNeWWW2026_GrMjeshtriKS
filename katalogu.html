@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kërko në katalogun e MjeshtriKS dhe ruaj shërbimet e preferuara."
+    />
+    <title>Katalogu i shërbimeve | MjeshtriKS</title>
+    <link rel="icon" href="images/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="kalo" href="#permbajtja">Kalo te përmbajtja</a>
+    <header>
+      <a class="logo" aria-label="MjeshtriKS, Ballina" href="index.html"
+        ><img src="images/mark.svg" alt="" width="36" height="36" />Mjeshtri<span>KS</span></a
+      >
+      <nav aria-label="Menuja kryesore">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="katalogu.html" aria-current="page">Shërbimet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="permbajtja">
+      <section class="container katalogu" aria-labelledby="titulli">
+        <div class="kreu-katalogut">
+          <h1 id="titulli">Shërbimet <span id="zona"></span></h1>
+          <button id="te-ruajturat" type="button" aria-pressed="false">
+            <img src="images/heart-teal.svg" alt="" width="20" height="20" /> Të preferuarat
+            <span id="numeruesi" aria-live="polite">0</span>
+          </button>
+        </div>
+        <div class="filtrat" role="search" aria-label="Filtro katalogun">
+          <label for="kerko" class="fshehur">Kërko sipas titullit</label>
+          <div class="fushe">
+            <img src="images/search-gray.svg" alt="" width="20" height="20" /><input
+              type="search"
+              name="kerko"
+              id="kerko"
+              placeholder="Kërko një shërbim…"
+              aria-controls="kartelat"
+            />
+          </div>
+          <label class="fshehur" for="kategoria">Kategoria</label>
+          <select id="kategoria" name="kategoria" aria-controls="kartelat">
+            <option value="">Të gjitha kategoritë</option>
+            <option value="pastrim">Pastrim</option>
+            <option value="riparime">Riparime</option>
+            <option value="hidraulike">Hidraulikë</option>
+            <option value="elektrike">Elektrikë</option>
+            <option value="ngjyrosje">Ngjyrosje</option>
+            <option value="kopshtari">Kopshtari</option>
+            <option value="transport">Transport</option>
+            <option value="klimatizim">Klimatizim</option>
+            <option value="zdrukthetari">Zdrukthëtari</option>
+            <option value="ndertimtari">Ndërtimtari</option>
+            <option value="bravandreqes">Bravandreqës</option>
+            <option value="kompjutere">IT dhe kompjuterë</option>
+            <option value="mekanike">Mekanikë</option>
+          </select>
+          <button type="button" id="pastro">Shfaq të gjitha</button>
+        </div>
+        <p id="rezultatet" role="status" aria-live="polite">13 shërbime</p>
+        <div id="kartelat">
+          <article data-kategoria="pastrim" data-fjalet="pastrues pastruese pastrime banesa dritare">
+            <img
+              class="foto"
+              src="images/clean.jpg"
+              alt="Pastrimi i banakut në kuzhinë"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Pastrim shtëpie"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Pastrim</span>
+              <h2>Pastrim shtëpie</h2>
+              <p>Pastrimi i kuzhinës, banjës dhe dhomave, me pajisjet e nevojshme të përfshira.</p>
+              <div class="cmimi">
+                <strong>Nga 10 €</strong
+                ><a href="kontakti.html?sherbimi=pastrim" aria-label="Kërko ofertë për pastrim shtëpie"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="riparime" data-fjalet="rregullim montim dollap mjeshter">
+            <img
+              class="foto"
+              src="images/tools.jpg"
+              alt="Çekiç dhe gozhdë mbi tavolinën e punës"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Riparime shtëpiake"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Riparime</span>
+              <h2>Riparime shtëpiake</h2>
+              <p>Montim raftesh dhe mobiliesh, ndërrim dorezash dhe rregullim dyersh.</p>
+              <div class="cmimi">
+                <strong>Nga 15 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=riparime"
+                  aria-label="Kërko ofertë për riparime shtëpiake"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article
+            data-kategoria="hidraulike"
+            data-fjalet="hidraulik rrjedh rubinet uje gyp banjo lavaman"
+          >
+            <img
+              class="foto"
+              src="images/pipes.jpg"
+              alt="Hidraulik që riparon tubin e lavamanit"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Riparim tubacionesh"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Hidraulikë</span>
+              <h2>Riparim tubacionesh</h2>
+              <p>Rregullim i rrjedhjeve, ndërrim rubinetash dhe zhbllokim i tubave të ujit.</p>
+              <div class="cmimi">
+                <strong>Nga 12 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=hidraulike"
+                  aria-label="Kërko ofertë për riparim tubacionesh"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="elektrike" data-fjalet="elektricist rryme prizë llamba drita">
+            <img
+              class="foto"
+              src="images/electrical.jpg"
+              alt="Kontrolli i siguresave në panelin elektrik"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Instalime elektrike"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Elektrikë</span>
+              <h2>Instalime elektrike</h2>
+              <p>Kontroll i instalimeve dhe vendosje prizash, çelësash e ndriçimi në banesë.</p>
+              <div class="cmimi">
+                <strong>Nga 20 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=elektrike"
+                  aria-label="Kërko ofertë për instalime elektrike"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="ngjyrosje" data-fjalet="bojaxhi lyerje moler ngjyra mure">
+            <img
+              class="foto"
+              src="images/painting.jpg"
+              alt="Muri i dhomës dhe veglat e bojaxhiut"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Ngjyrosje e brendshme"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Ngjyrosje</span>
+              <h2>Ngjyrosje e brendshme</h2>
+              <p>Mbrojtje e dyshemesë, përgatitje e mureve dhe lyerje me ngjyrën që zgjedh.</p>
+              <div class="cmimi">
+                <strong>Nga 25 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=ngjyrosje"
+                  aria-label="Kërko ofertë për ngjyrosje e brendshme"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="kopshtari" data-fjalet="kopshtar oborr kositje lule bari">
+            <img class="foto" src="images/garden.jpg" alt="Mbjellja e një bime në vazo" loading="lazy" />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Mirëmbajtje kopshti"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Kopshtari</span>
+              <h2>Mirëmbajtje kopshti</h2>
+              <p>Kositje bari, mbjellje lulesh dhe kujdes për bimët e oborrit sipas stinës.</p>
+              <div class="cmimi">
+                <strong>Nga 18 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=kopshtari"
+                  aria-label="Kërko ofertë për mirëmbajtje kopshti"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="transport" data-fjalet="bartje shpërngulje paketim">
+            <img
+              class="foto"
+              src="images/moving.jpg"
+              alt="Bartja e kutive gjatë shpërnguljes"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Bartje mobiliesh"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Transport</span>
+              <h2>Bartje mobiliesh</h2>
+              <p>Paketim, ngarkim dhe transport i mobilieve deri te adresa e shtëpisë së re.</p>
+              <div class="cmimi">
+                <strong>Nga 30 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=transport"
+                  aria-label="Kërko ofertë për bartje mobiliesh"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="klimatizim" data-fjalet="klima klimë kondicioner ftohje ngrohje">
+            <img
+              class="foto"
+              src="images/air.webp"
+              alt="Njësia e jashtme e kondicionerit"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Servis kondicioneri"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Klimatizim</span>
+              <h2>Servis kondicioneri</h2>
+              <p>Pastrim i filtrave dhe kontroll i ftohjes e ngrohjes para fillimit të sezonit.</p>
+              <div class="cmimi">
+                <strong>Nga 20 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=klimatizim"
+                  aria-label="Kërko ofertë për servis kondicioneri"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="zdrukthetari" data-fjalet="zdrukthëtar dru mobilieri kuzhine dollap">
+            <img
+              class="foto"
+              src="images/kitchen.webp"
+              alt="Kuzhinë moderne me dollapë prej druri"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Kuzhina me porosi"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Zdrukthëtari</span>
+              <h2>Kuzhina me porosi</h2>
+              <p>Matje e hapësirës, punim i dollapëve dhe montim i kuzhinës sipas projektit.</p>
+              <div class="cmimi">
+                <strong>Nga 50 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=zdrukthetari"
+                  aria-label="Kërko ofertë për kuzhina me porosi"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article
+            data-kategoria="ndertimtari"
+            data-fjalet="ndertim renovim rinovim pllaka parket sallon"
+          >
+            <img
+              class="foto"
+              src="images/living.webp"
+              alt="Sallon i rinovuar me dritare të mëdha dhe mobilie druri"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Renovim banese"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Ndërtimtari</span>
+              <h2>Renovim banese</h2>
+              <p>Riorganizim i dhomave, shtrim pllakash dhe përfundim i punimeve në banesë.</p>
+              <div class="cmimi">
+                <strong>Nga 60 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=ndertimtari"
+                  aria-label="Kërko ofertë për renovim banese"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="bravandreqes" data-fjalet="brava dry dere çelës">
+            <img
+              class="foto"
+              src="images/door.jpg"
+              alt="Mjeshtër që punon te dera e hyrjes"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Ndërrim bravash"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Bravandreqës</span>
+              <h2>Ndërrim bravash</h2>
+              <p>Hapje dere, zëvendësim i bravës së dëmtuar dhe përshtatje e mekanizmit të ri.</p>
+              <div class="cmimi">
+                <strong>Nga 15 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=bravandreqes"
+                  aria-label="Kërko ofertë për ndërrim bravash"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="kompjutere" data-fjalet="kompjuter laptop pc internet wifi">
+            <img
+              class="foto"
+              src="images/repair.webp"
+              alt="Riparimi i pjesëve elektronike të kompjuterit"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Riparim kompjuteri"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">IT dhe kompjuterë</span>
+              <h2>Riparim kompjuteri</h2>
+              <p>Diagnostikim i laptopit, ndërrim pjesësh dhe konfigurim i programeve të punës.</p>
+              <div class="cmimi">
+                <strong>Nga 12 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=kompjutere"
+                  aria-label="Kërko ofertë për riparim kompjuteri"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+          <article data-kategoria="mekanike" data-fjalet="mekanik vetura auto makine goma">
+            <img
+              class="foto"
+              src="images/garage.jpg"
+              alt="Mekanik që kontrollon gomën e veturës"
+              loading="lazy"
+            />
+            <button
+              class="zemer"
+              type="button"
+              aria-pressed="false"
+              aria-label="Ruaj te të preferuarat – Kontroll i veturës"
+            >
+              <img src="images/heart-dark.svg" alt="" width="21" height="21" />
+            </button>
+            <div class="detaje">
+              <span class="lloji">Mekanikë</span>
+              <h2>Kontroll i veturës</h2>
+              <p>Inspektim i gomave, kontroll i frenave dhe diagnostikim para udhëtimeve të gjata.</p>
+              <div class="cmimi">
+                <strong>Nga 15 €</strong
+                ><a
+                  href="kontakti.html?sherbimi=mekanike"
+                  aria-label="Kërko ofertë për kontroll i veturës"
+                  >Kërko ofertë <img src="images/arrowright-teal.svg" alt="" width="16" height="16"
+                /></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <a class="logo" aria-label="MjeshtriKS, Ballina" href="index.html"
+          ><img src="images/mark.svg" alt="" width="36" height="36" />Mjeshtri<span>KS</span></a
+        >
+        <small>Projekt demonstrues · Të dhënat dhe çmimet janë ilustruese.</small>
+        <a href="kontakti.html"
+          >Na kontakto <img src="images/arrowright-teal.svg" alt="" width="17" height="17"
+        /></a>
+      </div>
+    </footer>
+  </body>
+</html>

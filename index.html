@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Gjej shërbime për shtëpinë në qytetin tënd në Kosovë." />
+    <title>Problemi yt. Mjeshtri yt. | MjeshtriKS</title>
+    <link rel="icon" href="images/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="kalo" href="#permbajtja">Kalo te përmbajtja</a>
+    <header>
+      <a class="logo" aria-label="MjeshtriKS, Ballina" href="index.html"
+        ><img src="images/mark.svg" alt="" width="36" height="36" />Mjeshtri<span>KS</span></a
+      >
+      <nav aria-label="Menuja kryesore">
+        <ul>
+          <li><a href="index.html" aria-current="page">Ballina</a></li>
+          <li><a href="katalogu.html">Shërbimet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="permbajtja">
+      <section class="hero" aria-label="Kërkimi i shërbimeve">
+        <div class="skenat">
+          <img
+            src="images/living.webp"
+            alt="Sallon me divan, tavolinë druri dhe dritare të mëdha"
+            data-titulli="Renovim i sallonit"
+            data-kategoria="ndertimtari"
+            fetchpriority="high"
+          />
+          <img
+            src="images/kitchen.webp"
+            alt="Kuzhinë me dollapë druri dhe banak të bardhë"
+            data-titulli="Kuzhinë me porosi"
+            data-kategoria="zdrukthetari"
+            hidden
+          />
+          <img
+            src="images/terrace.webp"
+            alt="Tarracë me pergolë pranë kopshtit"
+            data-titulli="Rregullim i oborrit"
+            data-kategoria="kopshtari"
+            hidden
+          />
+          <img
+            src="images/room.webp"
+            alt="Dhomë e ndriçuar me mure të sapolyera"
+            data-titulli="Ngjyrosje e brendshme"
+            data-kategoria="ngjyrosje"
+            hidden
+          />
+        </div>
+        <div class="container">
+          <h1>Problemi yt.<br />Mjeshtri yt.</h1>
+          <p>Gjej mjeshtër të besuar për riparime, renovime dhe çdo punë tjetër në shtëpinë tënde.</p>
+          <form class="kerkimi" action="katalogu.html" method="get" role="search">
+            <label class="fshehur" for="kerkesa">Çfarë shërbimi të duhet?</label>
+            <div class="fushe">
+              <img src="images/search-dark.svg" alt="" width="24" height="24" /><input
+                id="kerkesa"
+                type="search"
+                name="q"
+                placeholder="Përshkruaj problemin ose shërbimin që të duhet"
+              />
+            </div>
+            <div class="veprimet">
+              <label class="fshehur" for="qyteti">Qyteti</label>
+              <div class="vendndodhja">
+                <img src="images/mappin-gray.svg" alt="" width="18" height="18" /><select
+                  id="qyteti"
+                  name="qyteti"
+                  required
+                >
+                  <option>Prishtinë</option>
+                  <option>Prizren</option>
+                  <option>Pejë</option>
+                  <option>Gjakovë</option>
+                  <option>Ferizaj</option>
+                  <option>Gjilan</option>
+                  <option>Mitrovicë</option>
+                  <option>Vushtrri</option>
+                  <option>Fushë Kosovë</option>
+                  <option>Podujevë</option>
+                  <option>Drenas</option>
+                  <option>Suharekë</option>
+                  <option>Lipjan</option>
+                  <option>Deçan</option>
+                  <option>Istog</option>
+                  <option>Klinë</option>
+                  <option>Rahovec</option>
+                  <option>Malishevë</option>
+                  <option>Viti</option>
+                  <option>Obiliq</option>
+                  <option>Skenderaj</option>
+                  <option>Kaçanik</option>
+                  <option>Kamenicë</option>
+                  <option>Dragash</option>
+                  <option>Shtime</option>
+                  <option>Graçanicë</option>
+                  <option>Junik</option>
+                  <option>Hani i Elezit</option>
+                  <option>Novobërdë</option>
+                  <option>Kllokot</option>
+                  <option>Shtërpcë</option>
+                  <option>Ranillug</option>
+                  <option>Partesh</option>
+                  <option>Mamushë</option>
+                  <option>Leposaviq</option>
+                  <option>Zveçan</option>
+                  <option>Zubin Potok</option>
+                  <option>Mitrovicë e Veriut</option></select
+                ><img src="images/chevrondown-gray.svg" alt="" width="16" height="16" />
+              </div>
+              <button class="kryesor" type="submit">
+                Gjej mjeshtër <img src="images/arrowright-white.svg" alt="" width="18" height="18" />
+              </button>
+            </div>
+          </form>
+          <small
+            ><img src="images/lockkeyhole-white.svg" alt="" width="15" height="15" /> Të dhënat e tua të
+            kontaktit mbeten private.</small
+          >
+          <ul class="statistika" aria-label="Statistika ilustruese">
+            <li>
+              <strong>4.9 <img src="images/star-yellow.svg" alt="" width="21" height="21" /></strong>nga
+              2,182 vlerësime
+            </li>
+            <li><strong>156</strong>mjeshtër lokalë</li>
+            <li><strong>4,992</strong>punë të kryera</li>
+          </ul>
+        </div>
+        <a href="#sherbimet" class="poshte" aria-label="Shko te shërbimet"
+          ><img src="images/chevrondown-white.svg" alt="" width="30" height="30"
+        /></a>
+        <div class="galeria">
+          <a id="titulli-fotos" href="katalogu.html?kategoria=ndertimtari">Renovim i sallonit</a>
+          <button id="para" type="button" aria-label="Fotoja e mëparshme">
+            <img src="images/chevronleft-white.svg" alt="" width="20" height="20" />
+          </button>
+          <button id="pas" type="button" aria-label="Fotoja tjetër">
+            <img src="images/chevronright-white.svg" alt="" width="20" height="20" />
+          </button>
+        </div>
+      </section>
+      <section id="sherbimet" class="container projektet">
+        <h2>Mjeshtër për çdo projekt në <span id="qyteti-titull">Prishtinë</span></h2>
+        <ul class="kategorite">
+          <li>
+            <a href="katalogu.html?kategoria=pastrim"
+              ><img src="images/spraycan-gray.svg" alt="" width="28" height="28" />Pastrim</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=riparime"
+              ><img src="images/wrench-gray.svg" alt="" width="28" height="28" />Riparime</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=hidraulike"
+              ><img src="images/droplets-gray.svg" alt="" width="28" height="28" />Hidraulikë</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=elektrike"
+              ><img src="images/plug-gray.svg" alt="" width="28" height="28" />Elektrikë</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=ngjyrosje"
+              ><img src="images/paintroller-gray.svg" alt="" width="28" height="28" />Ngjyrosje</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=kopshtari"
+              ><img src="images/trees-gray.svg" alt="" width="28" height="28" />Kopshtari</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=transport"
+              ><img src="images/truck-gray.svg" alt="" width="28" height="28" />Transport</a
+            >
+          </li>
+          <li>
+            <a href="katalogu.html?kategoria=klimatizim"
+              ><img src="images/snowflake-gray.svg" alt="" width="28" height="28" />Klimatizim</a
+            >
+          </li>
+        </ul>
+        <div class="fotot">
+          <a href="katalogu.html?kategoria=pastrim"
+            ><img src="images/clean.jpg" alt="Pastrimi i banakut në kuzhinë" /><span
+              >Pastrim shtëpie</span
+            ></a
+          >
+          <a href="katalogu.html?kategoria=hidraulike"
+            ><img src="images/pipes.jpg" alt="Hidraulik që riparon tubin e lavamanit" /><span
+              >Riparim tubacionesh</span
+            ></a
+          >
+          <a href="katalogu.html?kategoria=elektrike"
+            ><img src="images/electrical.jpg" alt="Kontrolli i siguresave në panelin elektrik" /><span
+              >Instalime elektrike</span
+            ></a
+          >
+          <a href="katalogu.html?kategoria=ngjyrosje"
+            ><img src="images/painting.jpg" alt="Muri i dhomës dhe veglat e bojaxhiut" /><span
+              >Ngjyrosje e brendshme</span
+            ></a
+          >
+        </div>
+        <a class="me-shume" href="katalogu.html"
+          >Shiko të gjitha shërbimet <img src="images/arrowright-teal.svg" alt="" width="18" height="18"
+        /></a>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <a class="logo" aria-label="MjeshtriKS, Ballina" href="index.html"
+          ><img src="images/mark.svg" alt="" width="36" height="36" />Mjeshtri<span>KS</span></a
+        >
+        <small>Projekt demonstrues · Të dhënat dhe çmimet janë ilustruese.</small>
+        <a href="kontakti.html"
+          >Na kontakto <img src="images/arrowright-teal.svg" alt="" width="17" height="17"
+        /></a>
+      </div>
+    </footer>
+  </body>
+</html>

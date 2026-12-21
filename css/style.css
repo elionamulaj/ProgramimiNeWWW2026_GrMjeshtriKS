@@ -1,0 +1,917 @@
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('fonts/inter.woff2') format('woff2');
+}
+@font-face {
+  font-family: Jakarta;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('fonts/plus-jakarta-sans.woff2') format('woff2');
+}
+
+:root {
+  --tekst: #18232a;
+  --gri: #53616c;
+  --jeshile: #00766b;
+  --sfond: #eaf7f5;
+  --vije: #dce5e6;
+  --titull: Jakarta, Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  font:
+    15px/1.55 Inter,
+    Arial,
+    sans-serif;
+  color: var(--tekst);
+  background: #fff;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--titull);
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  word-spacing: 0.035em;
+}
+h1 {
+  font-size: clamp(32px, 3.6vw, 46px);
+}
+h1 span,
+h2 span,
+.logo span {
+  color: var(--jeshile);
+}
+h2 {
+  font-size: clamp(24px, 3vw, 42px);
+}
+p,
+small {
+  color: var(--gri);
+}
+small {
+  font-size: 13px;
+}
+img {
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
+}
+a,
+button {
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #bdc9ce;
+  border-radius: 10px;
+  background: white;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  background: white;
+  border: 1px solid var(--vije);
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 14px;
+}
+button,
+.kryesor,
+.cmimi a,
+.me-shume,
+footer a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+button:hover {
+  background: var(--sfond);
+}
+.kryesor {
+  background: #007b6e;
+  color: white;
+  padding: 12px 18px;
+  font-size: 15px;
+  border: 0;
+}
+.kryesor:hover {
+  background: #005c51;
+}
+:focus-visible {
+  outline: 3px solid #0754b3;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+.fshehur,
+.kalo:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.kalo:focus {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  background: white;
+  z-index: 2;
+  padding: 12px;
+}
+.container {
+  width: min(1100px, 84%);
+  margin-inline: auto;
+}
+main {
+  min-height: calc(100vh - 182px);
+}
+header,
+footer .container,
+.kreu-katalogut,
+.cmimi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+header {
+  width: min(94%, 1360px);
+  margin: auto;
+  min-height: 76px;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  font: 800 26px/1 var(--titull);
+  letter-spacing: -1.2px;
+}
+.logo img {
+  margin-right: 7px;
+}
+nav ul,
+.statistika,
+.kategorite {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+}
+nav ul {
+  gap: clamp(20px, 3.3vw, 50px);
+  font-size: 14px;
+  font-weight: 550;
+}
+nav a {
+  display: block;
+  padding: 10px 0;
+}
+nav a:hover,
+nav a[aria-current] {
+  color: var(--jeshile);
+}
+nav a[aria-current] {
+  font-weight: 750;
+}
+nav li:last-child a {
+  padding: 11px 23px;
+  border-radius: 32px;
+  background: var(--sfond);
+  color: #00675f;
+  font-weight: 700;
+}
+nav li:last-child a:hover {
+  background: var(--jeshile);
+  color: white;
+}
+footer {
+  border-top: 1px solid var(--vije);
+}
+footer .container {
+  padding: 34px 0;
+  flex-wrap: wrap;
+}
+footer a:not(.logo),
+.me-shume,
+.cmimi a {
+  color: var(--jeshile);
+  font-weight: 650;
+  font-size: 14px;
+}
+footer a:not(.logo):hover,
+.me-shume:hover,
+.cmimi a:hover {
+  text-decoration: underline;
+}
+
+/* Ballina */
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(565px, 66vh, 700px);
+  background: #443b30;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.skenat,
+.skenat img,
+.skenat::after,
+.fotot a::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.skenat {
+  z-index: -1;
+}
+.skenat img {
+  object-position: 50% 55%;
+  animation: shfaq 0.45s;
+}
+@keyframes shfaq {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.skenat::after {
+  content: '';
+  background:
+    linear-gradient(90deg, #090f0fbd, #0a111195 30%, #0c12104d 55%, #0c131309 84%),
+    linear-gradient(0deg, #080f1259, transparent 38%);
+}
+.hero .container {
+  padding: 56px 0 74px;
+}
+.hero h1 {
+  font-size: clamp(50px, 4.45vw, 66px);
+  line-height: 1.09;
+}
+.hero p {
+  color: white;
+  font-weight: 510;
+  max-width: 470px;
+  font-size: clamp(16px, 1.23vw, 18px);
+  line-height: 1.48;
+  margin: 17px 0 24px;
+}
+.kerkimi {
+  background: #fff;
+  border-radius: 18px;
+  max-width: 610px;
+  padding: 12px 16px 16px;
+  color: var(--tekst);
+  box-shadow: 0 3px 17px #08131a26;
+}
+.fushe,
+.veprimet,
+.hero small,
+.galeria,
+.statistika strong {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.fushe {
+  padding: 0 4px;
+  min-width: 0;
+}
+.fushe input {
+  border: 0;
+  padding: 0;
+  height: 36px;
+  font-size: 16px;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #697683;
+  opacity: 1;
+}
+.veprimet {
+  margin-top: 10px;
+}
+.vendndodhja {
+  width: 35%;
+  max-width: 183px;
+  position: relative;
+}
+.vendndodhja img {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.vendndodhja img:first-child {
+  left: 14px;
+}
+.vendndodhja img:last-child {
+  right: 12px;
+}
+.vendndodhja select {
+  appearance: none;
+  min-height: 46px;
+  border-radius: 32px;
+  padding: 8px 32px 8px 40px;
+  font-size: 14px;
+  font-weight: 520;
+  text-overflow: ellipsis;
+}
+.veprimet button {
+  flex: 1;
+  min-height: 46px;
+}
+.hero small {
+  margin: 17px 0 24px;
+  gap: 8px;
+  color: white;
+}
+.statistika li {
+  font-size: 13px;
+  padding: 0 26px;
+}
+.statistika li:first-child {
+  padding-left: 0;
+}
+.statistika li + li {
+  border-left: 1px solid #ffffff60;
+}
+.statistika strong {
+  gap: 7px;
+  font: 700 28px/1.2 var(--titull);
+  letter-spacing: -0.025em;
+  margin-bottom: 6px;
+}
+.galeria,
+.poshte {
+  position: absolute;
+}
+.poshte {
+  bottom: 15px;
+  left: calc(50% - 15px);
+}
+.galeria {
+  right: 3.4%;
+  bottom: 26px;
+  gap: 9px;
+}
+.galeria a,
+.galeria button {
+  background: #10212286;
+  backdrop-filter: blur(8px);
+  border-radius: 32px;
+}
+.galeria a {
+  padding: 8px 15px;
+  font-size: 13px;
+  font-weight: 520;
+  margin-right: 8px;
+}
+.galeria button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-color: #ffffffb0;
+}
+.galeria button:hover,
+.galeria a:hover {
+  background: #14201fdb;
+}
+.projektet {
+  padding: 58px 0 64px;
+  text-align: center;
+}
+.kategorite {
+  margin: 36px 0 22px;
+  border-bottom: 1px solid var(--vije);
+}
+.kategorite li {
+  flex: 1;
+}
+.kategorite a {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 8px 0 15px;
+  color: var(--gri);
+  border-bottom: 3px solid transparent;
+}
+.kategorite a:hover,
+.kategorite a:focus-visible {
+  border-color: var(--jeshile);
+  color: var(--jeshile);
+}
+.fotot {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.fotot a {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  color: #fff;
+  text-align: left;
+}
+.fotot a::after {
+  content: '';
+  background: linear-gradient(transparent 35%, #000b);
+}
+.fotot img {
+  width: 100%;
+  aspect-ratio: 0.95;
+  transition: transform 0.4s;
+}
+.fotot a:hover img {
+  transform: scale(1.05);
+}
+.fotot span {
+  position: absolute;
+  z-index: 1;
+  bottom: 20px;
+  left: 18px;
+  right: 14px;
+  font: 700 19px/1.3 var(--titull);
+}
+.me-shume {
+  margin-top: 28px;
+}
+
+/* Katalogu dhe lista e të preferuarave */
+.katalogu,
+.kontakt {
+  padding: 52px 0 72px;
+  border-top: 1px solid var(--vije);
+}
+.kreu-katalogut h1 {
+  overflow-wrap: anywhere;
+}
+#te-ruajturat {
+  flex-shrink: 0;
+  color: var(--jeshile);
+  padding: 10px 15px;
+}
+#te-ruajturat[aria-pressed='true'] {
+  background: var(--sfond);
+  border-color: var(--jeshile);
+}
+#numeruesi {
+  background: var(--jeshile);
+  color: white;
+  border-radius: 16px;
+  padding: 2px 8px;
+  font-size: 13px;
+}
+.filtrat {
+  display: grid;
+  grid-template-columns: 1fr 236px auto;
+  gap: 12px;
+  margin: 32px 0 16px;
+}
+.filtrat .fushe,
+.filtrat select {
+  padding: 6px 17px;
+  border: 1px solid #bdc9ce;
+  border-radius: 32px;
+}
+#rezultatet {
+  margin: 18px 0;
+  font-size: 14px;
+}
+#kartelat {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+article {
+  position: relative;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 4px 14px #0a323306;
+  border: 1px solid var(--vije);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+article .foto {
+  width: 100%;
+  aspect-ratio: 1.75;
+}
+.detaje {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 21px;
+}
+.lloji {
+  font-size: 13px;
+  color: var(--jeshile);
+  font-weight: 650;
+}
+.detaje h2,
+.kontakt h2 {
+  font-size: 22px;
+  margin: 7px 0 10px;
+}
+.detaje p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  flex: 1;
+}
+.cmimi {
+  border-top: 1px solid var(--vije);
+  padding-top: 15px;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.zemer {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  box-shadow: 0 2px 10px #07152226;
+}
+.zemer[aria-pressed='true'] {
+  background: var(--jeshile);
+}
+.zemer[aria-pressed='true'] img {
+  filter: brightness(0) invert(1);
+}
+.zemer:hover {
+  transform: scale(1.08);
+}
+
+/* Kontakti */
+.kontakt {
+  display: grid;
+  grid-template-columns: 1fr 1.14fr;
+  gap: 8%;
+  align-items: start;
+}
+.hyrja p {
+  margin: 16px 0 24px;
+  max-width: 420px;
+  font-size: 17px;
+}
+.hyrja img {
+  width: 100%;
+  aspect-ratio: 1.7;
+  border-radius: 18px;
+  margin-bottom: 28px;
+}
+.hyrja ul {
+  padding: 0 0 0 20px;
+  color: var(--gri);
+}
+.hyrja li {
+  margin: 6px 0;
+}
+.hyrja li::marker {
+  color: var(--jeshile);
+}
+#kontakti {
+  display: grid;
+  gap: 16px;
+  border: 1px solid var(--vije);
+  border-radius: 20px;
+  padding: 30px;
+  background: white;
+  box-shadow: 0 8px 36px #1436360c;
+  min-width: 0;
+}
+#kontakti h2 {
+  margin: 0 0 6px;
+}
+#kontakti label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+#kontakti textarea {
+  resize: vertical;
+  display: block;
+}
+#kontakti small {
+  display: block;
+  margin-top: 4px;
+}
+#kontakti > small {
+  text-align: center;
+  margin: 0;
+}
+[aria-invalid='true'] {
+  border-color: #bc261c;
+}
+#gabimi {
+  color: #a01d14;
+  font-size: 14px;
+}
+#konfirmimi {
+  padding: 18px;
+  border-radius: 14px;
+  background: var(--sfond);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#konfirmimi h3 {
+  color: var(--jeshile);
+}
+#konfirmimi p {
+  margin-top: 8px;
+  color: var(--tekst);
+  white-space: pre-line;
+}
+
+@media (max-width: 1100px) {
+  .container {
+    width: 90%;
+  }
+  .kategorite {
+    font-size: 14px;
+  }
+  .detaje {
+    padding: 17px;
+  }
+  .detaje h2 {
+    font-size: 20px;
+  }
+  .kontakt {
+    gap: 5%;
+  }
+}
+@media (max-width: 930px) {
+  #kartelat,
+  .fotot {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .kategorite {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .fotot img {
+    aspect-ratio: 1.4;
+  }
+  .filtrat {
+    grid-template-columns: 1fr 205px;
+  }
+  .filtrat .fushe {
+    grid-column: 1/-1;
+  }
+  .filtrat select {
+    min-height: 45px;
+  }
+  .kontakt {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4%;
+  }
+  #kontakti {
+    padding: 21px;
+  }
+}
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px 0 8px;
+  }
+  .logo {
+    font-size: 23px;
+  }
+  .logo img {
+    width: 31px;
+    height: 31px;
+  }
+  nav ul {
+    gap: 22px;
+    font-size: 14px;
+  }
+  nav li:last-child a {
+    padding: 9px 16px;
+  }
+  .hero .container {
+    padding: 46px 0 87px;
+  }
+  .skenat img {
+    object-position: 61% center;
+  }
+  .skenat::after {
+    background:
+      linear-gradient(95deg, #0d1012bd, #08141852), linear-gradient(0deg, #060b1180, transparent);
+  }
+  .hero h1 {
+    font-size: clamp(40px, 10.8vw, 50px);
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .kerkimi {
+    padding: 10px 12px 13px;
+  }
+  .veprimet,
+  .fushe {
+    gap: 8px;
+  }
+  .fushe input {
+    font-size: 14px;
+  }
+  .veprimet .kryesor {
+    font-size: 14px;
+    gap: 6px;
+    padding: 10px 6px;
+  }
+  .vendndodhja {
+    width: 42%;
+  }
+  .vendndodhja select {
+    font-size: 13px;
+    padding-left: 29px;
+    padding-right: 23px;
+  }
+  .vendndodhja img:first-child {
+    left: 9px;
+    width: 15px;
+  }
+  .vendndodhja img:last-child {
+    right: 6px;
+    width: 13px;
+  }
+  .hero small,
+  .statistika li {
+    font-size: clamp(10px, 2.9vw, 12px);
+  }
+  .statistika {
+    max-width: 390px;
+    justify-content: space-between;
+  }
+  .statistika li {
+    padding: 0 3.5%;
+  }
+  .statistika li:last-child {
+    padding-right: 0;
+  }
+  .statistika strong {
+    font-size: 23px;
+  }
+  .statistika strong img {
+    width: 17px;
+  }
+  .galeria {
+    bottom: 18px;
+    right: 5%;
+    gap: 6px;
+  }
+  .galeria button {
+    width: 35px;
+    height: 35px;
+  }
+  .galeria a {
+    font-size: 11px;
+    padding: 7px 10px;
+    margin-right: 1px;
+  }
+  .poshte {
+    left: 5%;
+    bottom: 18px;
+  }
+  .projektet,
+  .katalogu,
+  .kontakt {
+    padding-block: 32px;
+  }
+  .projektet h2 {
+    text-wrap: balance;
+    font-size: 27px;
+  }
+  .kategorite {
+    gap: 6px 0;
+    font-size: 12px;
+    margin: 20px 0 14px;
+  }
+  .kategorite a {
+    padding-bottom: 8px;
+    gap: 5px;
+  }
+  .kategorite img {
+    width: 23px;
+  }
+  .fotot {
+    gap: 12px;
+  }
+  .fotot img {
+    aspect-ratio: 0.92;
+  }
+  .fotot span {
+    font-size: 15px;
+    left: 12px;
+    bottom: 14px;
+    right: 8px;
+  }
+  .kreu-katalogut {
+    align-items: start;
+    flex-direction: column;
+  }
+  .filtrat {
+    margin-top: 18px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 9px;
+  }
+  .filtrat select,
+  .filtrat button {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  .kontakt {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  #kontakti,
+  .hyrja {
+    width: 100%;
+  }
+  .hyrja img {
+    max-height: 160px;
+    margin-bottom: 18px;
+  }
+  .hyrja p {
+    font-size: 15px;
+    margin: 12px 0 17px;
+  }
+  .hyrja h2 {
+    font-size: 19px;
+  }
+  .hyrja li {
+    font-size: 14px;
+  }
+  #kontakti {
+    padding: 18px;
+  }
+  footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+@media (max-width: 580px) {
+  #kartelat {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
