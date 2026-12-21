@@ -1,0 +1,240 @@
+.panel-bg {
+  background: var(--soft);
+  min-height: 82vh;
+}
+.panel {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+  align-items: start;
+  gap: 38px;
+  padding-block: 42px 70px;
+}
+.panel > aside {
+  position: sticky;
+  top: 20px;
+  max-height: 95vh;
+  overflow: auto;
+  background: var(--bg);
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  padding: 13px;
+}
+.panel > aside > .row {
+  padding: 12px 4px 19px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+.panel-links {
+  display: grid;
+  gap: 5px;
+}
+.panel-links > a,
+.panel-links > button,
+.contacts button {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 14px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  font-weight: 550;
+  text-align: left;
+}
+.panel-links > *:hover,
+.job-filter button:hover,
+.contacts button:hover {
+  color: var(--teal);
+  background: var(--tint);
+}
+.panel > section > h1 {
+  font-size: 31px;
+  margin: 8px 0 10px;
+  overflow-wrap: anywhere;
+}
+.panel .four {
+  gap: 12px;
+}
+.panel .summaries > div {
+  border-radius: 15px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 18px;
+}
+.summaries h3 {
+  margin-top: 7px;
+  font-size: 24px;
+}
+.summaries > div:first-child {
+  background: var(--tint);
+  color: var(--teal);
+}
+.panel .mini {
+  flex: none;
+}
+.job-filter button {
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--line);
+}
+.booking h3 {
+  font-size: 18px;
+}
+.booking p {
+  font-size: 14px;
+  margin: 9px 0;
+}
+.booking .row:last-child:not(:empty) {
+  margin-top: 16px;
+}
+.booking button {
+  padding: 7px 16px;
+  min-height: 37px;
+  font-size: 13px;
+}
+.booking .text-button {
+  margin-left: auto;
+}
+.areas {
+  max-height: 200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  overflow: auto;
+  gap: 7px;
+}
+.upload {
+  cursor: pointer;
+  position: relative;
+}
+.upload input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  cursor: pointer;
+}
+.chat {
+  display: grid;
+  grid-template-columns: minmax(165px, 30%) 1fr;
+  padding: 0;
+  overflow: hidden;
+}
+.contacts {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  border-right: 1px solid var(--line);
+  overflow: auto;
+  max-height: 540px;
+}
+.chat .thread {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.thread > .row {
+  padding: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.thread > div:nth-child(2) {
+  padding: 18px;
+  overflow: auto;
+  height: 390px;
+}
+.thread form {
+  padding: 14px;
+  border-top: 1px solid var(--line);
+}
+.bubble {
+  background: var(--soft);
+  padding: 12px 15px;
+  border-radius: 15px 15px 15px 0;
+  margin-bottom: 12px;
+  width: fit-content;
+  max-width: 85%;
+}
+.bubble small {
+  font-size: 10px;
+  display: block;
+  margin-top: 4px;
+}
+.bubble.mine {
+  background: var(--tint);
+  border-radius: 15px 15px 0 15px;
+  margin-left: auto;
+}
+@media (max-width: 990px) {
+  .panel {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-block: 20px 40px;
+  }
+  .panel > aside {
+    position: static;
+    padding: 7px;
+    overflow: hidden;
+  }
+  .panel > aside > .row {
+    display: none;
+  }
+  .panel-links {
+    display: flex;
+    white-space: nowrap;
+    overflow: auto;
+  }
+  .panel-links > a,
+  .panel-links > button {
+    padding: 9px;
+    gap: 7px;
+  }
+}
+@media (max-width: 680px) {
+  .panel > section > h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .panel .card {
+    padding: 16px;
+  }
+  .panel .card.chat {
+    padding: 0;
+    grid-template-columns: 1fr;
+  }
+  .panel .contacts {
+    flex-direction: row;
+    white-space: nowrap;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .panel .contacts button {
+    padding: 7px 9px;
+    font-size: 13px;
+  }
+  .thread > div:nth-child(2) {
+    height: 42vh;
+  }
+  .panel .two {
+    grid-template-columns: 1fr;
+  }
+  .panel .row {
+    gap: 7px;
+  }
+  .panel .line {
+    flex-wrap: wrap;
+  }
+  .panel .areas .row {
+    font-size: 13px;
+  }
+  .panel .line .row {
+    gap: 0;
+  }
+  .panel .job-filter {
+    gap: 6px;
+  }
+  .job-filter button {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+}

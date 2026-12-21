@@ -1,0 +1,106 @@
+[
+  [
+    "Pastrim",
+    "pastrim pastrues pastrimi pastroj pastru pastroni larje laje",
+    ["Pastrim shtëpie", "clean"],
+    ["Pastrim dritaresh", "windows"],
+    ["Pastrim zyrash", "office"],
+    ["Pastrim pas renovimit", "vacuum"]
+  ],
+  [
+    "Riparime",
+    "mjeshter riparim riparime riparo montim televizor mobilje rafte dere dritare servis rregullim",
+    ["Riparime shtëpiake", "tools"],
+    ["Montim mobiliesh", "drill"],
+    ["Dyer dhe dritare", "door"],
+    ["Montim raftesh", "renovation"]
+  ],
+  [
+    "Hidraulikë",
+    "hidraulik hidraulikë uji ujë ujit rrjedh rubinet lavaman gyp gypa tuba bojler wc bllokim kanalizim banjo",
+    ["Riparim tubacionesh", "pipes"],
+    ["Ndërrim rubineti", "tap"],
+    ["Instalim sanitar", "bath"],
+    ["Montim lavamani", "flat"]
+  ],
+  [
+    "Elektrikë",
+    "elektricist elektrike elektricitet rryme rryma rrymes priz priza drita ndricim kabllo llamb siguresa",
+    ["Instalime elektrike", "electrical"],
+    ["Riparim prizash", "outlet"],
+    ["Montim ndriçimi", "lights"],
+    ["Kontroll i rrjetit", "drill"]
+  ],
+  [
+    "Ngjyrosje",
+    "ngjyrosje ngjyros lyerje lyej bojaxhi moler bojatisje ngjyre ngjyra mure muri",
+    ["Ngjyrosje e brendshme", "painting"],
+    ["Lyerje fasade", "color"],
+    ["Rrafshim muresh", "finish"],
+    ["Punime tavani", "ceiling"]
+  ],
+  [
+    "Kopshtari",
+    "kopshtar kopsht bari oborr gjelbërim lule krasitje pemë kositje",
+    ["Kositje bari", "lawn"],
+    ["Mbjellje lulesh", "garden"],
+    ["Mirëmbajtje oborri", "plants"],
+    ["Rregullim kopshti", "patio"]
+  ],
+  [
+    "Transport",
+    "bartje bart zhvendosje transferim shperngulje transport kamion ngarkim",
+    ["Paketim dhe shpaketim", "packing"],
+    ["Bartje mobiliesh", "moving"],
+    ["Shpërngulje zyre", "computer"],
+    ["Transport materialesh", "wood"]
+  ],
+  [
+    "Klimatizim",
+    "klima klimë kondicioner klimatizim ftohje ngrohje termopompe",
+    ["Montim klime", "heat"],
+    ["Servis klime", "air"],
+    ["Sistem ngrohjeje", "pipes"],
+    ["Ventilim", "ceiling"]
+  ],
+  [
+    "Zdrukthëtari",
+    "zdrukthëtar kuzhina kuzhine druri dru mobilieri dollap tavolina orendi parket",
+    ["Kuzhina me porosi", "kitchen"],
+    ["Punime druri", "renovation"],
+    ["Montim parketi", "wood"],
+    ["Dollapë me porosi", "bed"]
+  ],
+  [
+    "Ndërtimtari",
+    "ndertim ndertimtari fasade renovim rinovim banesa shtepi pllaka pllakash beton meremetim",
+    ["Renovim banese", "living"],
+    ["Shtrim pllakash", "bath"],
+    ["Ndërtim shtëpie", "wall"],
+    ["Punime betoni", "stone"]
+  ],
+  [
+    "Bravandreqës",
+    "bravandreqes bravë brava kyç çelës mbyllur dry hapje",
+    ["Hapje dere", "door"],
+    ["Ndërrim brave", "lock"],
+    ["Vendosje dryni", "tools"],
+    ["Montim dorezash", "drill"]
+  ],
+  [
+    "IT & Kompjuterë",
+    "it kompjuter kompjuterë laptop pc printer internet wifi rrjet programim telefon",
+    ["Riparim kompjuteri", "repair"],
+    ["Instalim programesh", "computer"],
+    ["Konfigurim rrjeti", "electrical"],
+    ["Montim pajisjesh", "office"]
+  ],
+  [
+    "Mekanikë",
+    "mekanik veture makina vetura auto goma makine motor frenat servisimi",
+    ["Kontroll i veturës", "garage"],
+    ["Diagnostikim", "computer"],
+    ["Servis i motorit", "tools"],
+    ["Riparime elektrike të veturës", "repair"]
+  ]
+]
