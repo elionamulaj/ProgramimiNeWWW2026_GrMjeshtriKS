@@ -79,20 +79,19 @@ Tabela lidh kontributet me commit-et përkatëse. Ndarja 50/50 përfshin edhe pu
 
 | Commit-i | Autori në Git | Përmbajtja |
 | --- | --- | --- |
-| [`e40a530`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/e40a530b31b3f9a239627724c7e0ccd225c1d73e) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
-| [`5482cf1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/5482cf17b0bc18b8ec97d7868c63f3fd83a21b00) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
-| [`6dd615b`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/6dd615b7dd93dc6a41304364a1964c216eebc91f) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
-| [`22a67e2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/22a67e2240b6c9f79cebe1277f6fe63bd8905ccd) | Arjanit Gojani | Udhëzimet e hapjes, funksionet, burimet dhe verifikimi i faqeve |
-| [`64db3b1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/64db3b116381ba996f28dd78b4b164e1d513f6e1) | Eliona Mulaj | Kartelat, paraqitja në telefon dhe fokusi me tastierë |
-| [`b5c1ca2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/b5c1ca2613e7fb81c6143d55e72c298348b0853e) | Eliona Mulaj | Renditja sipas çmimit, kërkimi me fjalë kyçe dhe ruajtja në `localStorage` |
-| [`1f57c61`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/1f57c616f33372b18c70086855c2c62e1538c414) | Eliona Mulaj | Dokumentimi i ndërfaqes dhe i testeve në 360 e 1000 px |
-| [`bfdf024`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/bfdf024599d781a00c95f01d0b8dcdd33fe763f2) | Arjanit Gojani | Kontrolli i versionit të integruar pas ndryshimeve të të dy autorëve |
-| [`938ae6c`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/938ae6c5bbf9c7365368665b2090ce2b2984b3d8) | Arjanit Gojani | Korrigjimi i navigimit në React dhe testi i ri në Chrome |
+| [`e40a530`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/e40a530b31b3f9a239627724c7e0ccd225c1d73e) | Arjanit Gojani | Aplikacioni ekzistues MjeshtriKS |
+| [`5482cf1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/5482cf17b0bc18b8ec97d7868c63f3fd83a21b00) | Arjanit Gojani | Tri faqet HTML, stili dhe kartelat |
+| [`6dd615b`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/6dd615b7dd93dc6a41304364a1964c216eebc91f) | Arjanit Gojani | Katalogu, filtrat, preferuarat dhe formulari |
+| [`22a67e2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/22a67e2240b6c9f79cebe1277f6fe63bd8905ccd) | Arjanit Gojani | Hapja, funksionet, burimet dhe verifikimi |
+| [`64db3b1`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/64db3b116381ba996f28dd78b4b164e1d513f6e1) | Eliona Mulaj | Kartelat, pamja në telefon dhe navigimi |
+| [`b5c1ca2`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/b5c1ca2613e7fb81c6143d55e72c298348b0853e) | Eliona Mulaj | Renditja sipas çmimit, kërkimi dhe preferuarat |
+| [`1f57c61`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/1f57c616f33372b18c70086855c2c62e1538c414) | Eliona Mulaj | Testimi në 360 px dhe 1000 px |
+| [`bfdf024`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/bfdf024599d781a00c95f01d0b8dcdd33fe763f2) | Arjanit Gojani | Verifikimi i versionit të integruar |
+| [`938ae6c`](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commit/938ae6c5bbf9c7365368665b2090ce2b2984b3d8) | Arjanit Gojani | Gabimi i navigimit në React |
 
 Shih [historinë e plotë të commit-eve në GitHub](https://github.com/elionamulaj/ProgramimiNeWWW2026_GrMjeshtriKS/commits/main/) ose përdor `git log --format="%h %an %s"` në terminal.
 
 ## Burimet dhe licencat
-
 
 - Elementet vizuale përdorin stilin e [MjeshtriKS](aplikacioni/frontend/src/styles.css), [katalogun e projektit](aplikacioni/frontend/src/catalog.json) dhe [listën e komunave](aplikacioni/database/cities.json). Funksionet në `js/script.js` përdorin drejtpërdrejt DOM-in.
 - Logoja [mark.svg](images/mark.svg) u krijua për MjeshtriKS dhe vjen nga [skedari origjinal i aplikacionit](aplikacioni/frontend/public/mark.svg).
@@ -139,4 +138,3 @@ Tri faqet HTML të versionit `b5c1ca2` u hapën nga disku në Chrome 159 me rrje
 - **Kërkesa për ofertë.** Nga ballina u zgjodhën Mitrovicë e Veriut dhe instalimet elektrike. Lidhja **Kërko ofertë** plotësoi qytetin dhe shërbimin në formular. Dërgimi me fusha bosh e ktheu fokusin te emri. Pas plotësimit, fokusi kaloi te përmbledhja.
 
 ---
-
