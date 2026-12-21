@@ -536,7 +536,7 @@ textarea::placeholder {
 }
 .filtrat {
   display: grid;
-  grid-template-columns: 1fr 236px auto;
+  grid-template-columns: minmax(0, 1fr) 210px 220px auto;
   gap: 12px;
   margin: 32px 0 16px;
 }
@@ -766,6 +766,17 @@ article:focus-within {
     gap: 5%;
   }
 }
+@media (max-width: 1000px) {
+  .filtrat {
+    grid-template-columns: 1fr 1fr auto;
+  }
+  .filtrat .fushe {
+    grid-column: 1/-1;
+  }
+  .filtrat select {
+    min-height: 45px;
+  }
+}
 @media (max-width: 930px) {
   #kartelat,
   .fotot {
@@ -778,15 +789,6 @@ article:focus-within {
   }
   .fotot img {
     aspect-ratio: 1.4;
-  }
-  .filtrat {
-    grid-template-columns: 1fr 205px;
-  }
-  .filtrat .fushe {
-    grid-column: 1/-1;
-  }
-  .filtrat select {
-    min-height: 45px;
   }
   .kontakt {
     grid-template-columns: 1fr 1.2fr;
@@ -960,6 +962,9 @@ article:focus-within {
     margin-top: 18px;
     grid-template-columns: minmax(0, 1fr) auto;
   }
+  .filtrat #kategoria {
+    grid-column: 1/-1;
+  }
   .filtrat select,
   .filtrat button {
     padding-inline: 12px;
@@ -1025,8 +1030,6 @@ article:focus-within {
   #kontakti .kryesor {
     padding-inline: 8px;
   }
-}
-@media (max-width: 375px) {
   .filtrat {
     grid-template-columns: minmax(0, 1fr);
   }

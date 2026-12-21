@@ -36,13 +36,13 @@
           </button>
         </div>
         <div class="filtrat" role="search" aria-label="Filtro katalogun">
-          <label for="kerko" class="fshehur">Kërko sipas titullit</label>
+          <label for="kerko" class="fshehur">Kërko një shërbim ose përshkruaj problemin</label>
           <div class="fushe">
             <img src="images/search-gray.svg" alt="" width="20" height="20" /><input
               type="search"
               name="kerko"
               id="kerko"
-              placeholder="Kërko një shërbim…"
+              placeholder="P.sh. Më rrjedh rubineti…"
               aria-controls="kartelat"
             />
           </div>
@@ -63,11 +63,23 @@
             <option value="kompjutere">IT dhe kompjuterë</option>
             <option value="mekanike">Mekanikë</option>
           </select>
+          <label class="fshehur" for="renditja">Rendit sipas çmimit</label>
+          <select id="renditja" name="renditja" aria-controls="kartelat">
+            <option value="">Rendit sipas çmimit</option>
+            <option value="rritje">Më i liri në fillim</option>
+            <option value="zbritje">Më i shtrenjti në fillim</option>
+          </select>
           <button type="button" id="pastro">Shfaq të gjitha</button>
         </div>
+        <p id="njoftim-ruajtje" role="status" hidden>
+          Ruajtja në shfletues nuk është e mundur. Ndryshimet mund të humbin pas rifreskimit.
+        </p>
         <p id="rezultatet" role="status" aria-live="polite">13 shërbime</p>
         <div id="kartelat">
-          <article data-kategoria="pastrim" data-fjalet="pastrues pastruese pastrime banesa dritare">
+          <article
+            data-kategoria="pastrim"
+            data-fjalet="pastrues pastruese pastrime banesa dritare pastroj shtepi"
+          >
             <img
               class="foto"
               src="images/clean.jpg"
@@ -94,7 +106,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="riparime" data-fjalet="rregullim montim dollap mjeshter">
+          <article
+            data-kategoria="riparime"
+            data-fjalet="rregullim montim dollap mjeshter raft dere doreze"
+          >
             <img
               class="foto"
               src="images/tools.jpg"
@@ -125,7 +140,7 @@
           </article>
           <article
             data-kategoria="hidraulike"
-            data-fjalet="hidraulik rrjedh rubinet uje gyp banjo lavaman"
+            data-fjalet="hidraulik rrjedh pikon rubinet uje uji gypi tubi tuba banjo lavaman kuzhine bllokuar"
           >
             <img
               class="foto"
@@ -155,7 +170,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="elektrike" data-fjalet="elektricist rryme prizë llamba drita">
+          <article
+            data-kategoria="elektrike"
+            data-fjalet="elektricist rryme rryma rrymen prize priza llamba drita siguresa korent"
+          >
             <img
               class="foto"
               src="images/electrical.jpg"
@@ -184,7 +202,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="ngjyrosje" data-fjalet="bojaxhi lyerje moler ngjyra mure">
+          <article
+            data-kategoria="ngjyrosje"
+            data-fjalet="bojaxhi lyerje moler ngjyra mure lyej mur"
+          >
             <img
               class="foto"
               src="images/painting.jpg"
@@ -213,7 +234,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="kopshtari" data-fjalet="kopshtar oborr kositje lule bari">
+          <article
+            data-kategoria="kopshtari"
+            data-fjalet="kopshtar oborr kositje kosit lule bari barin"
+          >
             <img class="foto" src="images/garden.jpg" alt="Mbjellja e një bime në vazo" loading="lazy" />
             <button
               class="zemer"
@@ -237,7 +261,7 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="transport" data-fjalet="bartje shpërngulje paketim">
+          <article data-kategoria="transport" data-fjalet="bartje shpërngulje paketim bart mobilje">
             <img
               class="foto"
               src="images/moving.jpg"
@@ -266,7 +290,7 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="klimatizim" data-fjalet="klima klimë kondicioner ftohje ngrohje">
+          <article data-kategoria="klimatizim" data-fjalet="klima klimë kondicioner ftoh ngroh">
             <img
               class="foto"
               src="images/air.webp"
@@ -295,7 +319,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="zdrukthetari" data-fjalet="zdrukthëtar dru mobilieri kuzhine dollap">
+          <article
+            data-kategoria="zdrukthetari"
+            data-fjalet="zdrukthëtar dru mobilieri kuzhine dollap"
+          >
             <img
               class="foto"
               src="images/kitchen.webp"
@@ -356,7 +383,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="bravandreqes" data-fjalet="brava dry dere çelës">
+          <article
+            data-kategoria="bravandreqes"
+            data-fjalet="brava dry dere dera çelës bllokuar hapet"
+          >
             <img
               class="foto"
               src="images/door.jpg"
@@ -385,7 +415,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="kompjutere" data-fjalet="kompjuter laptop pc internet wifi">
+          <article
+            data-kategoria="kompjutere"
+            data-fjalet="kompjuter laptop pc internet wifi ndizet"
+          >
             <img
               class="foto"
               src="images/repair.webp"
@@ -414,7 +447,10 @@
               </div>
             </div>
           </article>
-          <article data-kategoria="mekanike" data-fjalet="mekanik vetura auto makine goma">
+          <article
+            data-kategoria="mekanike"
+            data-fjalet="mekanik vetura auto makine makina goma frena"
+          >
             <img
               class="foto"
               src="images/garage.jpg"

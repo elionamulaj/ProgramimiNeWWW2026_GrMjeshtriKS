@@ -37,18 +37,55 @@ function nisBallinen() {
 
 // Lejon edhe kërkime si "shtepi" dhe "celes".
 function thjeshto(teksti) {
-  return teksti.trim().toLowerCase().replaceAll('ë', 'e').replaceAll('ç', 'c')
+  return teksti
+    .toLowerCase()
+    .replaceAll('ë', 'e')
+    .replaceAll('ç', 'c')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+}
+
+function fjaletEKerkimit(teksti) {
+  const fjalet = thjeshto(teksti).split(' ')
+  if (fjalet.length === 1) return fjalet
+
+  // Te "Më rrjedh rubineti" kërkojmë vetëm "rrjedh" dhe "rubineti".
+  const teZakonshme = [
+    'me', 'ma', 'te', 'ne', 'nga', 'per', 'nje', 'dhe', 'i', 'e', 'u', 'po', 'nuk',
+    'ka', 'kam', 'eshte', 'duhet', 'dua', 'kerkoj', 'nevoje', 'problem', 'punon', 'prishur'
+  ]
+  return fjalet.filter(fjala => !teZakonshme.includes(fjala))
 }
 
 function nisKatalogun() {
-  const kartelat = document.querySelectorAll('#kartelat article')
+  const lista = document.querySelector('#kartelat')
   const kerkimi = document.querySelector('#kerko')
   const kategoria = document.querySelector('#kategoria')
+  const renditja = document.querySelector('#renditja')
   const rezultatet = document.querySelector('#rezultatet')
   const butoniPreferuara = document.querySelector('#te-ruajturat')
   const numeruesi = document.querySelector('#numeruesi')
-  const preferuarat = new Set()
+  const njoftimi = document.querySelector('#njoftim-ruajtje')
+  const celesi = 'mjeshtriks.preferuarat'
   let vetemPreferuarat = false
+
+  // Lexojmë kartelat një herë, sipas radhës fillestare në HTML.
+  const kartelat = Array.from(lista.querySelectorAll('article'), kartela => {
+    const kodi = kartela.dataset.kategoria
+    const titulli = kartela.querySelector('h2').textContent
+    const pershkrimi = kartela.querySelector('.detaje p').textContent
+    const lloji = kartela.querySelector('.lloji').textContent
+    const fjalet = thjeshto(kartela.dataset.fjalet)
+    return {
+      kartela,
+      kodi,
+      titulli,
+      zemra: kartela.querySelector('.zemer'),
+      cmimi: parseFloat(kartela.querySelector('.cmimi strong').textContent),
+      teksti: thjeshto([titulli, kodi, lloji, pershkrimi, fjalet].join(' ')),
+      rrenjet: fjalet.split(' ').filter(fjala => fjala.length >= 4)
+    }
+  })
 
   kerkimi.value = parametrat.get('q') || ''
   kategoria.value = parametrat.get('kategoria') || ''
@@ -64,15 +101,23 @@ function nisKatalogun() {
     }
   }
 
+  function rendit() {
+    const radha = [...kartelat]
+    if (renditja.value === 'rritje') radha.sort((a, b) => a.cmimi - b.cmimi)
+    if (renditja.value === 'zbritje') radha.sort((a, b) => b.cmimi - a.cmimi)
+    // Edhe Tab ndjek rendin e ri të kartelave.
+    lista.append(...radha.map(sherbimi => sherbimi.kartela))
+  }
+
   // A. Çdo kartelë duhet t'i plotësojë të gjithë filtrat aktivë.
   function filtro() {
-    const fjala = thjeshto(kerkimi.value)
+    const fjalet = fjaletEKerkimit(kerkimi.value)
     let numri = 0
-    for (const kartela of kartelat) {
-      const kodi = kartela.dataset.kategoria
-      const titulli = kartela.querySelector('h2').textContent
-      const teksti = thjeshto(titulli + ' ' + kodi + ' ' + kartela.dataset.fjalet)
-      const perputhet = teksti.includes(fjala)
+    for (const { kartela, kodi, teksti, rrenjet } of kartelat) {
+      // Fjalët mund të jenë në çfarëdo rendi. "rubinet" përfshin edhe "rubineti".
+      const perputhet = fjalet.every(fjala =>
+        teksti.includes(fjala) || rrenjet.some(rrenja => fjala.startsWith(rrenja))
+      )
       const kategoriaSakte = !kategoria.value || kodi === kategoria.value
       const eRuajtur = !vetemPreferuarat || preferuarat.has(kodi)
       kartela.hidden = !(perputhet && kategoriaSakte && eRuajtur)
@@ -91,19 +136,44 @@ function nisKatalogun() {
 
   kerkimi.addEventListener('input', filtro)
   kategoria.addEventListener('change', filtro)
+  renditja.addEventListener('change', rendit)
   document.querySelector('#pastro').addEventListener('click', () => {
     kerkimi.value = ''
     kategoria.value = ''
+    renditja.value = ''
     vetemPreferuarat = false
     butoniPreferuara.setAttribute('aria-pressed', 'false')
+    rendit()
     filtro()
   })
 
-  // C. Numëruesi përfshin edhe të preferuarat që momentalisht janë të fshehura.
-  for (const kartela of kartelat) {
-    const zemra = kartela.querySelector('.zemer')
-    const kodi = kartela.dataset.kategoria
-    const titulli = kartela.querySelector('h2').textContent
+  // C. Ruajmë vetëm kodet e shërbimeve, pa dublime ose kode të vjetruara.
+  function lexoPreferuarat() {
+    try {
+      const kodet = JSON.parse(localStorage.getItem(celesi) || '[]')
+      if (Array.isArray(kodet)) {
+        return new Set(kodet.filter(kod => kartelat.some(sherbimi => sherbimi.kodi === kod)))
+      }
+    } catch {
+      njoftimi.hidden = false
+    }
+    return new Set()
+  }
+
+  let preferuarat = lexoPreferuarat()
+
+  function shfaqPreferuarat() {
+    for (const { kodi, zemra, titulli } of kartelat) {
+      const ruajtur = preferuarat.has(kodi)
+      const veprimi = ruajtur ? 'Hiq nga të preferuarat' : 'Ruaj te të preferuarat'
+      zemra.setAttribute('aria-pressed', String(ruajtur))
+      zemra.setAttribute('aria-label', veprimi + ' – ' + titulli)
+    }
+    numeruesi.textContent = preferuarat.size
+    filtro()
+  }
+
+  for (const { kartela, kodi, zemra } of kartelat) {
     zemra.addEventListener('click', () => {
       if (preferuarat.has(kodi)) {
         preferuarat.delete(kodi)
@@ -111,22 +181,30 @@ function nisKatalogun() {
         preferuarat.add(kodi)
       }
 
-      const ruajtur = preferuarat.has(kodi)
-      const veprimi = ruajtur ? 'Hiq nga të preferuarat' : 'Ruaj te të preferuarat'
-      zemra.setAttribute('aria-pressed', String(ruajtur))
-      zemra.setAttribute('aria-label', veprimi + ' – ' + titulli)
-      numeruesi.textContent = preferuarat.size
-      filtro()
+      try {
+        localStorage.setItem(celesi, JSON.stringify([...preferuarat]))
+        njoftimi.hidden = true
+      } catch {
+        njoftimi.hidden = false
+      }
+      shfaqPreferuarat()
       if (kartela.hidden) butoniPreferuara.focus()
     })
   }
+
+  window.addEventListener('storage', event => {
+    if (event.key === celesi || event.key === null) {
+      preferuarat = lexoPreferuarat()
+      shfaqPreferuarat()
+    }
+  })
 
   butoniPreferuara.addEventListener('click', () => {
     vetemPreferuarat = !vetemPreferuarat
     butoniPreferuara.setAttribute('aria-pressed', String(vetemPreferuarat))
     filtro()
   })
-  filtro()
+  shfaqPreferuarat()
 }
 
 // B. Formulari përdor vetëm të dhënat e faqes. Nuk komunikon me server.
