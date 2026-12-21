@@ -138,3 +138,5 @@ Tri faqet HTML të versionit `b5c1ca2` u hapën nga disku në Chrome 159 me rrje
 - **Katalogu.** U provuan kërkimi nga ballina, filtrimi pa rezultate, renditja në të dy drejtimet dhe rikthimi i 13 kartelave. Dy të preferuarat mbetën të ruajtura pas rifreskimit. Numëruesi mbeti 2 kur filtri shfaqi vetëm njërën dhe zbriti në 0 pas heqjes së të dyjave.
 - **Kërkesa për ofertë.** Nga ballina u zgjodhën Mitrovicë e Veriut dhe instalimet elektrike. Lidhja **Kërko ofertë** plotësoi qytetin dhe shërbimin në formular. Dërgimi me fusha bosh e ktheu fokusin te emri. Pas plotësimit, fokusi kaloi te përmbledhja.
 
+---
+
