@@ -109,7 +109,7 @@ Shih [historinë e plotë të commit-eve në GitHub](https://github.com/elionamu
 | [terrace.webp](images/terrace.webp) | [Unsplash](https://unsplash.com/photos/93TYtgVkGOo) | [Unsplash License](https://unsplash.com/license) |
 | [tools.jpg](images/tools.jpg) | [Pexels](https://images.pexels.com/photos/209235/pexels-photo-209235.jpeg) | [Pexels License](https://www.pexels.com/license/) |
 
-## Verifikimi i rezultateve
+## Verifikimi
 
 - **Faqet HTML** u provuan në Chrome pa internet në 320, 360, 768, 1000 dhe 1440 px. U kontrolluan imazhet, navigimi me tastierë, filtrimi dhe renditja e 13 kartelave, ruajtja e të preferuarave dhe validimi i formularit. U korrigjua lidhja e ofertës që të përcjellë qytetin dhe shërbimin e zgjedhur.
 - **Në React** u korrigjua një gabim gjatë kalimit nga ballina te rezultatet. Një test i ri në Chrome e riprodhoi gabimin para korrigjimit dhe kaloi pas tij. Komanda `npm run test:browser` në dosjen `aplikacioni` ekzekuton tri testet me Chrome dhe MySQL.
