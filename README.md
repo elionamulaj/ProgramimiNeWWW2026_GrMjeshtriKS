@@ -55,9 +55,9 @@ Repository i përbashkët nuk kishte histori kur u përgatit ky version. Tabela 
 
 | Commit-i | Autori në Git | Përmbajtja |
 | --- | --- | --- |
-| [`4694ca3`](https://github.com/elionamulaj/MjeshtriKS/commit/4694ca33e2abd8db5ed5edc85163f270e6caf317) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
-| [`2a188f3`](https://github.com/elionamulaj/MjeshtriKS/commit/2a188f3a63e68b868cd47c55408fea5d50d9c73c) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
-| [`77922b6`](https://github.com/elionamulaj/MjeshtriKS/commit/77922b6989c37845c4cc8af520dd8f1e3f63fcea) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
+| [`e40a530`](https://github.com/elionamulaj/MjeshtriKS/commit/e40a530b31b3f9a239627724c7e0ccd225c1d73e) | Arjanit Gojani | Importi i aplikacionit ekzistues, testet dhe dokumentimi i tij |
+| [`5482cf1`](https://github.com/elionamulaj/MjeshtriKS/commit/5482cf17b0bc18b8ec97d7868c63f3fd83a21b00) | Arjanit Gojani | Tri faqet HTML, stili i përbashkët, kartelat dhe imazhet |
+| [`6dd615b`](https://github.com/elionamulaj/MjeshtriKS/commit/6dd615b7dd93dc6a41304364a1964c216eebc91f) | Arjanit Gojani | Kërkimi, filtrimi, lista e të preferuarave, galeria dhe validimi i formularit |
 
 Për kontrollin e historisë përdor `git log --oneline --format="%h %an %s"`. Komanda `git rev-parse HEAD` tregon SHA-në e plotë të versionit aktual.
 
